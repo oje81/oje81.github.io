@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글로벌 청년정책 브리프 제11호</title>
+<style>
+  :root{
+    --bg:#F7F4EE; --card:#FFFFFF; --ink:#1F1B16; --ink2:#5C554B; --ink3:#8A8276;
+    --accent:#B4482A; --label:#3D5A80; --rule:#D9D2C6; --tint:#F1EBE1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .sheet{max-width:820px;margin:0 auto;background:var(--card);border-left:1px solid var(--rule);border-right:1px solid var(--rule);padding:34px 44px 40px 44px;}
+
+  .eyebrow{font-size:10.5px;letter-spacing:2.2px;color:var(--accent);font-weight:700;}
+  .title{font-size:34px;line-height:1.15;font-weight:700;letter-spacing:-0.5px;margin-top:7px;}
+  .title small{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:var(--ink3);margin-top:4px;}
+  .rules{margin-top:13px;border-top:2px solid var(--accent);}
+  .rules div{border-top:1px solid var(--rule);margin-top:3px;}
+  .issueline{margin-top:9px;font-size:11.5px;color:var(--ink3);letter-spacing:0.4px;}
+  .blurb{margin-top:11px;font-size:12.5px;line-height:1.75;color:var(--ink2);max-width:62ch;}
+
+  .lead{margin-top:24px;padding:18px 20px;background:var(--tint);border:1px solid var(--rule);border-left:4px solid var(--accent);}
+  .lead .kicker{font-size:10.5px;letter-spacing:1.6px;color:var(--label);font-weight:700;}
+  .lead h2{margin:7px 0 0;font-size:21px;line-height:1.4;font-weight:700;letter-spacing:-0.3px;}
+  .lead p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--ink2);}
+
+  .stats{display:table;width:100%;margin-top:16px;border:1px solid var(--rule);border-collapse:collapse;}
+  .stats .cell{display:table-cell;width:33.33%;padding:12px 14px;border-right:1px solid var(--rule);vertical-align:top;background:var(--tint);}
+  .stats .cell:last-child{border-right:0}
+  .stats .n{font-size:19px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;letter-spacing:-0.5px;}
+  .stats .c{font-size:10.5px;line-height:1.5;color:var(--ink2);padding-top:3px;}
+
+  section{margin-top:26px;}
+  .shead{border-top:1px solid var(--ink);padding-top:8px;}
+  .shead .num{font-size:10.5px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;}
+  .shead .name{font-size:15.5px;font-weight:700;padding-left:7px;letter-spacing:-0.2px;}
+  .shead .note{font-size:10.5px;color:var(--ink3);padding-left:8px;}
+
+  .item{margin-top:14px;padding-top:2px;}
+  .item + .item{margin-top:15px;}
+  .tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:1.2px;color:var(--accent);border:1px solid var(--accent);padding:1px 5px;vertical-align:2px;}
+  .tag.re{color:var(--label);border-color:var(--label);}
+  .item h3{margin:6px 0 0;font-size:14px;line-height:1.5;font-weight:700;letter-spacing:-0.2px;}
+  .item h3 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);}
+  .cite{margin-top:4px;font-size:11px;line-height:1.6;color:var(--ink3);}
+  .body{margin-top:6px;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .check{margin-top:6px;padding-left:11px;border-left:2px solid var(--rule);font-size:11.5px;line-height:1.7;color:var(--ink2);}
+  .check b{color:var(--label);font-size:10.5px;letter-spacing:0.8px;}
+
+  ul.news{margin:12px 0 0;padding:0;list-style:none;}
+  ul.news li{padding:0 0 0 13px;position:relative;font-size:12.5px;line-height:1.78;margin-top:11px;}
+  ul.news li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:var(--accent);}
+  ul.news li b{font-weight:700;}
+  ul.news li .src{font-size:10.5px;color:var(--ink3);}
+  ul.news li .src a{color:var(--ink3);}
+
+  .lens{margin-top:13px;padding:15px 18px;background:var(--tint);border:1px solid var(--rule);}
+  .lens .h{font-size:10.5px;letter-spacing:1.2px;color:var(--label);font-weight:700;}
+  .lens h3{margin:5px 0 0;font-size:15px;line-height:1.45;font-weight:700;}
+  .lens p{margin:8px 0 0;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .lens p.counter{padding-left:11px;border-left:2px solid var(--accent);color:var(--ink2);font-size:11.5px;line-height:1.7;}
+  .lens p.counter b{color:var(--accent);font-size:10.5px;letter-spacing:0.8px;}
+
+  .setup{margin-top:13px;font-size:12.5px;line-height:1.78;}
+  .two{display:table;width:100%;margin-top:13px;border-collapse:collapse;}
+  .two .col{display:table-cell;width:50%;vertical-align:top;padding:13px 15px;border:1px solid var(--rule);}
+  .two .col:first-child{border-right:0;}
+  .two .ch{font-size:12px;font-weight:700;margin-bottom:7px;}
+  .two .a .ch{color:var(--accent);}
+  .two .b .ch{color:var(--label);}
+  .two p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .two p:last-child{margin-bottom:0}
+  .pt b{display:inline-block;margin-right:7px;font-size:11px;padding:0 5px;border:1px solid currentColor;vertical-align:1px}
+  .a .pt b{color:var(--accent)}.b .pt b{color:var(--label)}
+  .hyp{margin-top:13px;padding:13px 15px;border:1px solid var(--ink);}
+  .hyp .h{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:7px;}
+  .hyp p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .hyp p:last-child{margin-bottom:0}
+  .hyp b{color:var(--ink);margin-right:7px;}
+  .pred{display:block;margin-top:2px;color:var(--accent)}
+  .close{margin-top:12px;font-size:12.5px;line-height:1.78;}
+
+  footer{margin-top:24px;border-top:1px solid var(--ink);padding-top:12px;font-size:11px;line-height:1.75;color:var(--ink3);}
+  footer b{color:var(--ink2);}
+  a{color:var(--accent);}
+
+  @media print{
+    @page{size:A4;margin:13mm;}
+    body{background:#fff;font-size:8.7pt;}
+    .sheet{max-width:none;border:0;padding:0;}
+    .two,.hyp,.lead,.lens{break-inside:avoid;} .item,section{break-inside:auto;} .shead{break-after:avoid;}
+    a{text-decoration:none;}
+    .title{font-size:21pt;margin-top:4px;}
+    .title small{font-size:8.5pt;}
+    .eyebrow{font-size:7pt;}
+    .issueline{font-size:7.6pt;margin-top:6px;}
+    .blurb{font-size:8.2pt;line-height:1.6;margin-top:7px;}
+    .rules{margin-top:9px;}
+    .lead{margin-top:11px;padding:10px 12px;}
+    .lead h2{font-size:14.5pt;}
+    .lead p{font-size:8.5pt;line-height:1.6;margin-top:5px;}
+    .stats{margin-top:10px;}
+    .stats .cell{padding:8px 10px;}
+    .stats .n{font-size:12.5pt;}
+    .stats .c{font-size:7pt;line-height:1.4;}
+    section{margin-top:12px;}
+    .shead .num{font-size:7pt;}
+    .shead .name{font-size:11pt;}
+    .shead .note{font-size:7pt;}
+    .item{margin-top:8px;}
+    .item + .item{margin-top:8px;}
+    .tag{font-size:6.4pt;padding:0 4px;}
+    .item h3{font-size:9.4pt;line-height:1.4;margin-top:4px;}
+    .cite{font-size:7.2pt;line-height:1.45;margin-top:2px;}
+    .body{font-size:8.3pt;line-height:1.5;margin-top:3px;}
+    .check{font-size:7.6pt;line-height:1.46;margin-top:3px;padding-left:8px;}
+    .check b{font-size:7pt;}
+    ul.news{margin-top:8px;}
+    ul.news li{font-size:8.3pt;line-height:1.5;margin-top:6px;}
+    ul.news li .src{font-size:7pt;}
+    .lens{margin-top:8px;padding:9px 11px;}
+    .lens .h{font-size:7pt;}
+    .lens h3{font-size:10pt;}
+    .lens p{font-size:8.3pt;line-height:1.5;margin-top:5px;}
+    .lens p.counter{font-size:7.6pt;line-height:1.46;}
+    .setup{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    .two{margin-top:8px;}
+    .two .col{padding:9px 11px;}
+    .two .ch,.hyp .h{font-size:7.4pt;margin-bottom:5px;}
+    .two p,.hyp p{font-size:7.7pt;line-height:1.48;margin-bottom:3px;color:var(--ink2);}
+    .pt b{font-size:6.6pt;padding:0 3px;margin-right:4px;}
+    .hyp{margin-top:8px;padding:9px 11px;}
+    .hyp b{font-size:7.5pt;margin-right:4px;}
+    .pred{display:inline;margin-left:4px;}
+    .close{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    footer{margin-top:11px;padding-top:7px;font-size:7.1pt;line-height:1.55;}
+  }
+  @media (max-width:640px){
+    .sheet{padding:24px 18px 30px;}
+    .title{font-size:27px}
+    .stats,.stats .cell,.two,.two .col{display:block;width:100%;}
+    .stats .cell{border-right:0;border-bottom:1px solid var(--rule);}
+    .two .col:first-child{border-right:1px solid var(--rule);border-bottom:0;}
+    .two .col.b{margin-top:12px;border-top:1px solid var(--rule);}
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}}
+  :root[data-theme="dark"]{--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}
+  :root:not([data-theme="light"]) body{background:var(--bg);}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="eyebrow">글로벌 청년정책 브리프 · 매주 발행 · 제도와 거버넌스의 눈으로 읽는 청년정책</div>
+  <div class="title">글로벌 청년정책 브리프<small>Global Youth Policy Brief</small></div>
+  <div class="rules"><div></div></div>
+  <div class="issueline">제11호 &nbsp;·&nbsp; 2026. 11. 30. &nbsp;·&nbsp; 연구 4편 · 정책 5건 · 제도의 눈 1편 · 쟁점 1건</div>
+  <div class="blurb">국제기구와 주요국의 청년정책 동향을 한국 청년정책과 나란히 놓고, 행정학의 관점(제도, 거버넌스, 성과관리, 참여)에서 읽습니다. 같은 물음을 붙들고 있는 분을 찾습니다.</div>
+
+  <div class="lead">
+    <div class="kicker">이번 호의 쟁점</div>
+    <h2>청년정책 전담기관 논쟁: 청년재단, 청년정책조정위원회, 청년정책진흥원 사이에서</h2>
+    <p>한국 청년정책의 조정 기구는 세 겹입니다. 2020년 9월 국무총리가 위원장인 청년정책조정위원회가 설치되었고, 2021년 6월 국무조정실에 청년정책조정실이 생겼으며, 올해 2월에는 총리 주재 청년정책 관계장관회의가 더해졌습니다. 지원 기능은 다른 곳에 있습니다. 2015년 10월 청년희망재단으로 출범한 비영리 재단법인 청년재단이 중앙청년지원센터와 청년의 날 행사를 맡고, 한국고용정보원이 온라인 플랫폼 온통청년을 운영합니다. 지난 7월 발의된 청년기본법 개정안은 이 지원 기능을 국가가 세우는 청년정책진흥원으로 합치자고 제안했고, 11월 19일 정무위원회에 상정되었습니다. 11월 3일에는 국회에 18번째 상임위원회로 청년위원회를 두자는 국회법 개정안도 발의되었습니다. 이번 호는 51개국 자료로 청년법과 청년 부처의 효과를 비교한 연구, 두 부처의 백서로 저출산·고령사회 정책의 분절을 잰 연구, 노르웨이 259개 지방정부에서 조정 수단과 조직 구조의 효과를 견준 연구, 그리고 기관화의 유행을 검토한 고전으로 전담기관 논쟁을 거버넌스·조정의 관점에서 읽습니다. 스웨덴은 1959년에 만든 청년청에 올해부터 종교단체와 소수민족 정책을 더했고, 일본은 발족 4년차 こども家庭庁의 사업을 전면 재검토하고 있으며, 아일랜드는 지난해 청년 업무를 아동부에서 교육부로 옮겼습니다.</p>
+  </div>
+
+  <div class="stats">
+    <div class="cell"><div class="n">48개 기관 · 15 / 17</div><div class="c">2026년 중앙행정기관 청년정책 시행계획에 참여한 기관 수와, 그 소관이 나뉘어 있는 국회 상임위원회 수<br>(청년기본법 19~34세 · 국회법 개정안 발의 의원실 자료의 보도 인용 2건, 원문 미열람)</div></div>
+    <div class="cell"><div class="n">51개국</div><div class="c">청년법과 '청년' 이름을 단 부처의 유무가 청년의 삶의 질과 관련되는지를 세계가치조사 자료로 비교한 국가 수. 청년법은 유의했고 부처명은 유의하지 않았다<br>(분석 대상 청년의 연령 범위는 초록에 없음 · 이용해·김기헌·신동훈 2023)</div></div>
+    <div class="cell"><div class="n">7조 4,956억 엔</div><div class="c">일본 こども家庭庁의 2026년도 당초예산. 발족 4년차에 모든 사업의 최종 지출처 공개와 사업 폐지·통합을 진행 중<br>(こども 연령 상한 없음, 若者 조사는 15~39세 · 내각부 특명담당대신 기자회견 2026. 8. 25.)</div></div>
+  </div>
+
+  <section>
+    <div class="shead"><span class="num">01</span><span class="name">연구 동향</span><span class="note">최신 3편(국내 2 + 국제 1) + 다시 읽기 1편</span></div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://m.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=757164a5425cc44a7ecd42904f0c5d65">청년정책의 법적, 행정적 기반이 청년의 삶의 질에 미치는 영향: 세계가치조사(World Values Survey) 결과</a></h3>
+      <div class="cite">이용해·김기헌·신동훈(2023), 『사회복지정책』 50(3), 145–169. 한국사회복지정책학회(KCI 등재). DOI 10.15855/swp.2023.50.3.145 · RISS 상세 레코드로 확인, DBpia 레코드는 검색 결과로만 확인(자동 접근 차단) · 영문 초록 확보, 본문 미열람 · 연령 정의: 초록에 없음(세계가치조사 차수와 청년 범위는 본문 확인 대상) · 3년 전 논문이나 이번 쟁점에 직결되어 실음</div>
+      <div class="body">저자들은 한국청소년정책연구원의 연구진이다. 청년정책을 위한 독립된 법과 행정 조직을 두는 것이 청년의 삶의 질과 관련이 있는지를 물었다. 삶의 질은 경제(물질적 결핍), 교육·고용(니트 여부), 행복의 세 영역으로 나누었다. 자료는 세계가치조사이고, 청년법 제정 여부와 청년정책 체계의 정보를 확인할 수 있는 51개국을 위계선형모형으로 분석했다. 초록에 따르면 <b>청년법이 있는 나라의 청년은 물질적 결핍 수준이 낮고 행복도가 높았다.</b> 반면 정부 부처의 이름에 '청년(youth)'이 들어간 나라에서는 통계적으로 유의한 긍정적 효과가 확인되지 않았다. 국내 청년정책 연구가 한국의 조례, 전달체계, 참여기구를 분석해 온 데 비해, 이 연구는 국가 간 자료로 법과 조직의 효과를 따로 검증한 드문 시도다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;횡단 자료이므로 법이 삶의 질을 높인 것인지, 삶의 질이 높은 나라가 법을 만들 여유가 있었던 것인지 가릴 수 없다. 부처 이름에 '청년'이 있는지로 행정 기반을 재는 것은 거친 측정이다. 스웨덴은 부처 없이 청년청을 두고, 일본의 こども家庭庁은 이름에 청년이 없으며, 한국은 국무조정실의 실 단위다. 니트 영역의 결과와 통제변수는 초록에 없다. 그래도 이 연구는 전담 조직의 간판보다 법적 근거가 결과와 관련이 있을 수 있다는 자료를 남긴다. 한국은 법은 있고 전담 조직은 없는 사례에 해당한다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://m.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=5021e9b1ea20c0e74884a65323211ff0">토픽모델링을 통한 부처간 저출산·고령사회 정책 가외성(Redundancy)의 실증분석: 보건복지부와 고용노동부의 백서를 중심으로</a></h3>
+      <div class="cite">강호준·박예종(2024), 『정책분석평가학회보』 34(3), 205–236. 한국정책분석평가학회(KCI 등재). DOI 미표시 · RISS 상세 레코드로 확인, 학회 사이트와 DBpia는 자동 접근이 되지 않아 2차 확인 미완 · 초록 확보, 본문 미열람 · 청년을 다룬 연구가 아니며 분석 토픽에 '청년지원'이 포함됨 · 연령 정의: 해당 없음</div>
+      <div class="body">저출산·고령사회 정책은 총리 소속 위원회가 기본계획을 세우고 여러 부처가 집행하는 구조다. 청년정책과 같은 설계다. 저자들은 이 구조에서 부처 정책이 얼마나 겹치고 얼마나 갈라지는지를 재려고 보건복지부와 고용노동부의 백서를 키워드 보조 토픽모델(KeyATM)로 분석하고, 두 부처의 토픽 구성을 코사인 유사도로 비교했다. 초록에 따르면 토픽의 비중은 저출산·고령사회기본계획의 전략과 패러다임에 따라 움직였다. 7개 토픽 가운데 <b>청년지원, 사회안전망 강화, 돌봄·교육, 여성지원·성평등·재생산권의 4개는 분절 경향을, 일과 삶의 균형 1개는 유사·중복 경향을</b> 보였다. 부처 간 유사도는 부처 연계를 강조한 제3차 기본계획 기간에 올랐고, 포괄적이고 추상적인 패러다임을 제시한 제4차 기본계획 기간에 내렸다. 저자들은 이 분야의 가외성이 중복보다 분절에 가깝고 최근 그 정도가 심해졌다고 본다. 국내 가외성 연구가 사업 중복의 비판에 치우쳐 온 가운데, 이 연구는 분절을 같은 척도로 함께 잰 점이 다르다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;백서는 부처가 스스로 쓰는 문서여서 실제 사업의 중복과 분절은 문서의 유사도와 다를 수 있다. 제3차 기간의 유사도 상승이 조정의 결과인지 두 부처가 기본계획의 문구를 함께 옮겨 적은 결과인지는 이 설계로 가릴 수 없다. 분절이 나쁜 것인지 분업인지도 연구는 판단하지 않는다. 청년지원이 분절 토픽에 들었다는 결과를 청년정책조정위원회 체계에 그대로 옮길 수는 없다. 다만 위원회가 조정하고 부처가 집행하는 구조에서 기본계획이 연계를 명시한 시기에만 부처 문서가 가까워졌다는 관찰은 이번 쟁점에 쓸 수 있다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국제</span>
+      <h3><a href="https://doi.org/10.1080/15309576.2024.2315016">Explaining Coordination Quality in Public Service Delivery</a></h3>
+      <div class="cite">Kårtvedt, L. E.(2024), <i>Public Performance &amp; Management Review</i> 47, 849–872(호 미확인, CC BY). DOI 10.1080/15309576.2024.2315016 · Semantic Scholar DOI 레코드와 출판사 서지로 이중 확인 · 초록 확보, 본문 PDF는 자동 접근이 막혀 미열람 · 청년을 다룬 연구가 아니며 지방정부 공공서비스 조정 일반을 다룸</div>
+      <div class="body">정부마다 조정 문제를 다루는 성과가 다르고, 기존 연구는 조직의 특성이 그 차이를 설명한다고 보아 왔다. 저자는 노르웨이 259개 지방정부를 대상으로 세 가지 조직 특성이 공공서비스 조정의 질을 얼마나 설명하는지를 분석했다. 조정 수단을 얼마나 쓰는지, 조직이 얼마나 구조적으로 전문화되어 있는지, 서비스 사이의 업무 상호의존성이 얼마나 높은지다. 기존 설문과 새로 모은 설문을 합쳐 다층 회귀분석을 했다. 초록에 따르면 <b>조정 수단을 더 많이 도입한 지방정부와 업무 상호의존성이 높은 지방정부에서 관리자들은 조정의 질을 더 좋게 평가했다. 구조적 전문화는 조정의 질과 상관이 없었다.</b> 저자는 지방정부가 조정을 촉진할 역량을 갖고 있으며, 조정 노력이 관리자의 역량 인식과 서비스의 일관성에 영향을 준다고 본다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;조정의 질은 관리자의 자기보고로 쟀으므로 이용자가 겪는 조정과 다를 수 있다. 조정 문제가 큰 곳이 조정 수단을 더 들였다면 수단의 효과는 과소 추정된다. 구조적 전문화의 효과가 없다는 결과는 구조가 무관하다는 뜻일 수도 있고, 노르웨이 지방정부 사이에 구조의 차이가 작아서일 수도 있다. 중앙 부처 사이의 조정은 지방정부 안의 부서 조정과 다르다. 그래도 이 연구는 조직을 어떻게 나누느냐보다 어떤 조정 수단을 쓰느냐를 먼저 물어야 한다는 자료를 보탠다. 진흥원과 청년위원회는 모두 조직의 수를 바꾸는 제안이다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag re">다시 읽기</span>
+      <h3><a href="https://doi.org/10.1080/13876980108412663">Agency Fever? Analysis of an International Policy Fashion</a></h3>
+      <div class="cite">Pollitt, C., Bathgate, K., Caulfield, J., Smullen, A. &amp; Talbot, C.(2001), <i>Journal of Comparative Policy Analysis</i> 3(3), 271–290. DOI 10.1080/13876980108412663 · Semantic Scholar DOI 레코드(인용 88회)와 호주국립대 연구포털 레코드로 이중 확인 · 초록 확보, 본문 미열람 · 요약은 원문 재확인 대상 · 청년을 다룬 연구가 아님</div>
+      <div class="body">저자들은 1980년대 중반부터 15년 동안 OECD 여러 나라의 정부가 많은 기능을 기관(agency)형 조직으로 옮겨 온 흐름을 '기관화 열병'이라고 부르고, 이 유행이 왜 퍼졌는지, 얼마나 깊이 들어갔는지, 수사가 실제 관행으로 얼마나 이어졌는지를 물었다. 기관의 정의는 비교 연구에서 분명하지 않고, 몇 나라에서는 기관이 새 제도도 아니었다. 결론은 두 가지다. <b>기관화가 성과를 높인다는 믿음은 여러 이론에서 뒷받침되지만 그 이익을 보여 주는 체계적 증거는 빈약하다.</b> 그리고 나라마다 실제 운영 방식의 차이가 커서 성과관리의 기본 요건이 갖추어졌는지조차 의심스러운 경우가 적지 않다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;25년 전 글이고 대상은 집행 기능을 부처에서 떼어 낸 기관들이다. 한국의 진흥원안은 민간 재단의 기능을 국가 기관으로 옮기는 제안이어서 방향이 반대다. 그러나 두 경우 모두 조직 형태를 바꾸면 성과가 달라진다는 전제를 두고 있고, 저자들이 요구한 것은 그 전제의 증거였다. 정무위원회 검토보고가 특수법인 설립이 공익에 불가결한지를 물은 것은 같은 질문이다.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">02</span><span class="name">정책·제도 동향</span><span class="note">국제 3건 + 국내 2건</span></div>
+    <ul class="news">
+      <li><b>[국내] 국회에 18번째 상임위원회 '청년위원회'를 두는 국회법 개정안 발의(모경종 의원, 11. 3.).</b> 보도에 따르면 개정안은 국무조정실 업무 가운데 청년정책에 관한 사항을 청년위원회 소관으로 두고, 각 부처의 청년정책 시행계획에 든 사업의 예산안과 결산을 국회의장이 소관 상임위원회에 넘길 때 청년위원회에도 함께 회부하도록 했다. 기존 상임위원회의 소관과 예산 심사권은 그대로 둔다. 의원실은 2026년 시행계획에 참여한 48개 기관의 소관이 17개 상임위원회 가운데 15곳에 나뉘어 있고 한 해 30조 원의 청년정책 예산을 처음부터 끝까지 살피는 상임위원회가 없다고 밝혔다. 국무조정실은 정무위원회 소관이고, 청년 주거 예산은 국토교통위원회가, 청년 일자리 예산은 기후에너지환경노동위원회가 심사한다. 지난 4월 제18차 청년정책조정위원회가 확정한 2026년 시행계획은 5개 분야 389개 과제, 약 30조 원이다(보도 2건 교차, 보도자료 원문 미열람). 행정부의 조정 공백을 국회의 구조로 보완하려는 제안이다. 의안번호와 공동발의 의원 수는 확인하지 못했고 보도 2건을 교차했다. <span class="src"><a href="https://www.dt.co.kr/article/12093009">디지털타임스(11. 4.)</a> · <a href="https://www.ntoday.co.kr/news/articleView.html?idxno=130564">투데이신문(11. 3.)</a> · <a href="https://newsseoul.co.kr/news/view/1065607812353895">제18차 조정위(4. 28., 보도)</a></span></li>
+      <li><b>[국내] 국무조정실, 제3차 청년친화도시로 광양시·의성군·춘천시 지정(11. 18.). 지정 기간은 2027~2031년, 국비는 2년간 5억 원.</b> 청년기본법에 따라 국무총리가 228개 자치단체 가운데 해마다 3곳을 5년 동안 지정한다. 63곳이 신청해 광역자치단체 심사로 41곳이 추천되었고, 청년 7명과 전문가 6명으로 구성된 민간 평가위원회가 서면과 현장 평가로 청년정책 추진기반, 실적·성과, 조성계획을 심사했다. 국비 5억 원에 지방비 5억 원이 붙고, 지정 기간 동안 국무조정실과 관계부처가 컨설팅, 정책자문, 교육을 지원한다. 1차(2025. 2.)는 관악구·부산진구·거창군, 2차(2025. 12.)는 순천시·공주시·성동구였다. 중앙이 지방 청년정책의 추진기반을 심사해 재정과 자문을 붙이는 수직 조정 수단이다. 국무조정실 발표문(정책브리핑)으로 확인했다. <span class="src"><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148975993">국무조정실(11. 18.)</a></span></li>
+      <li><b>[국제] 스웨덴: 청년·시민사회청(MUCF), 2026년 1월 1일부터 종교단체 지원청(SST)을 통합하고 스톡홀름 주행정청이 맡던 소수민족 정책을 이관받았다.</b> MUCF는 1959년 국가청년위원회(Statens ungdomsråd)로 설립되어 2014년 지금 이름이 되었고, 청년정책과 시민사회 정책의 지식 생산, 정부 기관 간 조정, 지자체·시민사회와의 협력, 보조금 배분을 맡는다. 정부는 2025년 10월 통합을, 12월 기관 지침 개정을 발표했다. 사회장관은 "임무와 역량을 한 기관에 모으면 조정에 더 나은 여건이 만들어진다"고 밝혔고, 새 지침은 기관에 관할 영역의 다른 행위자를 이끌고 지원하는 역할을 더 분명히 두었다. 2025년 연차보고서에 따르면 기관은 스톡홀름과 벡셰에서 운영되고, 청년 생활실태 보고서 「Ung idag」 2건을 냈으며, 행사 284회에 21,360명이 참여했다. 전담기관이 청년을 넘어 시민사회 전반의 기관으로 넓어지는 변천이다. 연령 정의는 하나가 아니다. 전국 청년 설문은 16~25세, 태도조사는 16~29세다. <span class="src"><a href="https://regeringen.se/pressmeddelanden/2025/10/mucf-far-utokat-ansvar-for-trossamfundsfragor/">정부(2025. 10. 9.)</a> · <a href="https://regeringen.se/pressmeddelanden/2025/12/mucf-far-i-uppgift-att-ansvara-for-politiken-for-de-nationella-minoriteterna-judar-romer-sverigefinnar-och-tornedalingar/">정부(2025. 12. 4.)</a> · <a href="https://www.mucf.se/sites/default/files/2026/02/mucf-arsredovisning-2025.pdf">연차보고서 2025</a> · <a href="https://www.mucf.se/sites/default/files/2026/01/mucf-strategisk-plan-2026-2028-tillganglig.pdf">전략계획 2026~2028</a></span></li>
+      <li><b>[국제] 일본: 발족 4년차 こども家庭庁, 모든 사업의 최종 지출처 공개와 사업 폐지·통합을 진행. 담당 대신은 "필요하기 때문에 개혁해야 한다"고 밝혔다.</b> こども家庭庁은 2023년 4월 아동·청년 정책의 사령탑으로 발족했다. 정부가 올해 1~2월 모은 보조금 적정화 의견에서 예산의 불투명성이 지적되자, 담당 대신은 6월 16일 모든 위탁·보조사업의 최종 지출처와 금액을 2026년도 예산분부터 인터넷에 공개하고(2027년도 중 실현 목표), 효과가 불분명한 위탁사업과 역할을 끝낸 모델사업을 폐지하겠다고 밝혔다. 8월 25일에는 발족 4년차를 맞아 "남길 것, 고칠 것, 더 강화할 것"을 분명히 하겠다고 했고, 9월 17일에는 SNS의 비판을 두고 "こども家庭庁은 필요하기 때문에 개혁을 진행해야 한다"고 말했다. 2026년도 당초예산은 7조 4,956억 엔이다. 사령탑 기관의 존폐 논쟁이 예산 공개와 사업 정리로 이어진 사례다. こども의 연령 상한은 없다. <span class="src"><a href="https://www.cao.go.jp/minister/2602_h_kikawada/20260917kaiken.html">내각부 기자회견(9. 17.)</a> · <a href="https://www.caa.go.jp/notice/statement/kikawada2/047344.html">기자회견(8. 25.)</a> · <a href="https://fukushishimbun.com/series07/45601">福祉新聞(6. 29.)</a></span></li>
+      <li><b>[국제] 아일랜드: 2025년 5월 1일 청년 업무를 아동·평등·장애·통합·청년부에서 교육부로 이관하고, 5월 2일 교육부를 '교육청년부'로 개칭했다.</b> 정부 명령 S.I. 181/2025와 185/2025는 청년업무법 2001의 기능, 청년시설·서비스기금, 청년단체에 대한 재정 지원과 감독, 청년정책의 수립과 이행을 교육부 장관에게 옮겼다. S.I. 179/2025는 부처명을 Department of Education and Youth로, S.I. 180/2025는 옛 부처를 아동·장애·평등부로 바꾸었다. 전담 부처를 새로 만들지 않고 청년 기능을 아동 부처에서 교육 부처로 옮긴 선택이다. 청년업무법 2001은 청년을 25세 미만으로 정의한다. 이관의 효과를 평가한 공식 문서는 확인하지 못했다. <span class="src"><a href="https://www.irishstatutebook.ie/2025/en/si/0181.html">S.I. 181/2025</a> · <a href="https://www.irishstatutebook.ie/2025/en/si/0179.html">S.I. 179/2025</a> · <a href="https://www.irishstatutebook.ie/2025/en/si/0180.html">S.I. 180/2025</a> · <a href="https://www.irishstatutebook.ie/2001/en/act/pub/0042/sec0002.html">청년업무법 제2조</a></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">03</span><span class="name">제도의 눈</span><span class="note">이번 호의 렌즈: 거버넌스·조정</span></div>
+    <div class="lens">
+      <div class="h">조정 기구는 세 겹이고 지원 기능은 민간에 있다</div>
+      <h3>전담기관 논쟁은 조직의 수보다 조정 수단의 설계에 관한 문제일 수 있다</h3>
+      <p>거버넌스·조정의 관점에서 보면 한국 청년정책의 추진체계는 위쪽이 두텁고 아래쪽이 비어 있다. 조정 기구는 위원회(2020), 조정실(2021), 관계장관회의(2026)의 세 겹이다. 지원 기능은 민간 재단과 공공기관으로 나뉘어 있고, 국회에서는 15개 상임위원회가 나누어 심사한다. 진흥원안은 아래쪽을 하나로 묶자는 제안이고, 청년위원회안은 국회 쪽을 하나로 묶자는 제안이다. 두 제안은 모두 조직을 하나 더 두는 해법이다. 이번 호의 연구들은 이 해법에 조건을 단다. 이용해 외는 청년 이름을 단 부처의 유무가 아니라 청년법의 유무가 삶의 질과 관련이 있다고 보고했다. Kårtvedt는 조직을 어떻게 나누느냐가 아니라 조정 수단을 얼마나 쓰느냐가 조정의 질을 설명한다고 보고했다. 강호준·박예종은 위원회가 조정하는 구조에서 기본계획이 부처 연계를 명시한 시기에만 부처 문서가 가까워졌다고 보고했다. 폴릿 외는 기관을 만들면 성과가 오른다는 믿음에 체계적 증거가 빈약하다고 적었다. 해외 사례도 같은 방향이다. 스웨덴은 67년 된 청년청의 임무를 넓혔고, 일본은 사령탑으로 만든 청의 사업을 4년 만에 전면 재검토하며, 아일랜드는 청년 업무를 아동 부처에서 교육 부처로 옮겼다. 셋 다 조직의 신설이 아니라 기존 조직의 임무 재배치였다. 한국에서 남은 공백은 두 제안 어디에도 48개 기관의 사업을 묶을 조정 수단이 적혀 있지 않다는 점이라고 본다. 제2차 기본계획이 진흥원의 기능으로 적은 것은 전달체계의 통합 운영, 프로그램 개발, 인재 양성이다. 부처 조정은 그 목록에 없다. 기획예산처가 예산을 편성할 때 기본계획을 존중하도록 한 개정안의 조항이 오히려 조정 수단에 가깝다.</p>
+      <p class="counter"><b>반대 해석</b> &nbsp;조직의 신설이 조정 수단을 만드는 조건일 수 있다. 공동 지표와 정보 공유는 누군가 운영해야 하고, 민간 재단은 부처에 자료를 요구할 권한이 없다. Kårtvedt의 결과는 지방정부 안의 부서 조정에 관한 것이어서 중앙 부처 사이에서는 구조가 더 중요할 수 있다. 이용해 외의 부처명 변수는 거친 측정이므로 전담 조직의 효과를 기각한 것으로 볼 수 없다. 스웨덴이 청년청의 임무를 넓힌 것은 기관이 유용했기 때문일 수 있다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">04</span><span class="name">쟁점 노트</span><span class="note">청년정책진흥원은 필요한가: 전담기관 설립론과 조정 수단 우선론</span></div>
+    <div class="setup">설립론은 민간 재단과 공공기관으로 나뉜 지원 기능을 국가 기관으로 합쳐야 책임과 전문성을 물을 수 있다고 본다. 수단론은 조정의 문제가 기관의 수가 아니라 부처를 움직일 수단의 부재에서 나오므로, 기관을 세우기 전에 위원회와 조정실에 예산, 지표, 권한을 주는 것이 먼저라고 본다. 두 입장은 국고가 들어가는 특수법인이 공익에 불가결한지를 물은 정무위원회 검토보고의 질문에 다르게 답한다.</div>
+    <div class="two">
+      <div class="col a"><div class="ch">전담기관을 세워야 한다</div>
+        <p class="pt"><b>근거</b>국무조정실은 분산된 전달체계를 통합 관리하기 위해 진흥원 설립의 필요성에 공감한다는 의견을 국회에 냈다(보도). 전국 청년센터 250곳의 종사자 조사와 교육을 민간 재단이 맡는 구조다(제9호). 제2차 기본계획은 진흥원 신설을 과제로 적었다.</p>
+        <p class="pt"><b>사례</b>스웨덴은 1959년부터 국가 기관이 청년정책을 추적하고 보조금을 배분해 왔다. 대만 청년기본법은 각급 정부에 청년사무 전담단위를 의무화했다(제10호).</p>
+        <p class="pt"><b>함의</b>성과는 통합 뒤 플랫폼과 센터 지원의 운영 비용과 이용률, 청년센터 종사자의 1년 미만 근속 비율(47.4%, 제9호)의 변화로 잰다.</p></div>
+      <div class="col b"><div class="ch">조정 수단이 먼저다</div>
+        <p class="pt"><b>근거</b>51개국 비교에서 청년 이름을 단 부처는 삶의 질과 관련이 없었다(이용해 외 2023). 노르웨이 259개 지방정부에서 조정의 질을 설명한 것은 구조가 아니라 조정 수단이었다(Kårtvedt 2024). 기관화의 이익을 보여 주는 체계적 증거는 빈약하다(Pollitt 외 2001).</p>
+        <p class="pt"><b>사례</b>일본은 사령탑 기관을 만든 지 4년 만에 사업 전면 재검토에 들어갔다. 아일랜드는 기관을 만들지 않고 기능을 옮겼다. 영국은 법과 기관 없이 전략으로 간다(제10호).</p>
+        <p class="pt"><b>함의</b>성과는 시행계획 389개 과제에 공동 지표가 몇 개 붙는지, 부처 문서의 유사도가 오르는지, 예산 편성에서 기본계획 존중 조항이 작동하는지로 잰다.</p></div>
+    </div>
+    <div class="hyp"><div class="h">경쟁 가설: 청년정책진흥원이 설립되면 무엇이 달라지는가</div>
+      <p><b>H1 통합</b>지원 기능이 한 기관에 모여 전달체계의 중복이 줄고 센터 지원이 표준화된다<span class="pred">맞다면 → 설립 2년 안에 온통청년과 중앙청년지원센터의 기능이 진흥원으로 옮겨지고, 청년센터 종사자 조사·교육의 전국 기준이 생기며, 1년 미만 근속 비율이 내려간다.</span></p>
+      <p><b>H2 병존</b>기존 기관은 남고 진흥원이 하나 더 생겨 조정할 상대만 는다<span class="pred">맞다면 → 청년재단, 한국고용정보원, 진흥원이 함께 남고 시행계획의 지원 사업 수와 위탁 계약 수가 늘며, 부처 조정은 그대로 조정위원회에 남는다.</span></p>
+      <p><b>H3 대체</b>진흥원 설립이 조정 수단의 논의를 대신해 예산 연계와 공동 지표는 미뤄진다<span class="pred">맞다면 → 개정안 심사에서 진흥원 조항은 통과하고 기본계획 존중 조항은 삭제되거나 완화되며, 국회 청년위원회 법안은 진전이 없다.</span></p></div>
+    <div class="close">세 가설은 법안심사소위원회의 심사 결과와 설립 뒤 지원 기능의 이관 여부로 가려볼 수 있다. 이 브리프는 청년기본법 개정안의 소위 심사, 국회법 개정안(청년위원회)의 심사, 국무조정실의 전담조직 검토, 일본 こども家庭庁 2027년도 예산안의 사업 폐지 규모를 계속 추적한다.</div>
+  </section>
+
+  <footer>
+    <b>발행·편집</b> 오지은 (연세대 공공문제연구소 전문연구원 · 행정학 박사) &nbsp;·&nbsp; 매주 월요일 오전 9시 &nbsp;·&nbsp; 아카이브 <a href="https://oje81.github.io/youth/">oje81.github.io/youth</a><br>
+    다음 호 예고 · 청년정책 추진실적 평가와 청년 평가위원: 부처 평가는 무엇을 재고 무엇을 바꾸는가, 성과관리·측정의 렌즈로<br>
+    제보·기고, 그리고 브리프를 함께 받으실 분(성함·소속·이메일) 추천은 편집인에게 회신해 주세요. 수신을 원치 않으시면 알려주시면 바로 제외하겠습니다.<br>
+    이 브리프는 Claude(Anthropic)와 함께 만듭니다. 무엇을 실을지와 어떻게 읽을지는 편집인이 정합니다.
+  </footer>
+</div>
+</body>
+</html>
