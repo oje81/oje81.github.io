@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글로벌 청년정책 브리프 제12호</title>
+<style>
+  :root{
+    --bg:#F7F4EE; --card:#FFFFFF; --ink:#1F1B16; --ink2:#5C554B; --ink3:#8A8276;
+    --accent:#B4482A; --label:#3D5A80; --rule:#D9D2C6; --tint:#F1EBE1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .sheet{max-width:820px;margin:0 auto;background:var(--card);border-left:1px solid var(--rule);border-right:1px solid var(--rule);padding:34px 44px 40px 44px;}
+
+  .eyebrow{font-size:10.5px;letter-spacing:2.2px;color:var(--accent);font-weight:700;}
+  .title{font-size:34px;line-height:1.15;font-weight:700;letter-spacing:-0.5px;margin-top:7px;}
+  .title small{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:var(--ink3);margin-top:4px;}
+  .rules{margin-top:13px;border-top:2px solid var(--accent);}
+  .rules div{border-top:1px solid var(--rule);margin-top:3px;}
+  .issueline{margin-top:9px;font-size:11.5px;color:var(--ink3);letter-spacing:0.4px;}
+  .blurb{margin-top:11px;font-size:12.5px;line-height:1.75;color:var(--ink2);max-width:62ch;}
+
+  .lead{margin-top:24px;padding:18px 20px;background:var(--tint);border:1px solid var(--rule);border-left:4px solid var(--accent);}
+  .lead .kicker{font-size:10.5px;letter-spacing:1.6px;color:var(--label);font-weight:700;}
+  .lead h2{margin:7px 0 0;font-size:21px;line-height:1.4;font-weight:700;letter-spacing:-0.3px;}
+  .lead p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--ink2);}
+
+  .stats{display:table;width:100%;margin-top:16px;border:1px solid var(--rule);border-collapse:collapse;}
+  .stats .cell{display:table-cell;width:33.33%;padding:12px 14px;border-right:1px solid var(--rule);vertical-align:top;background:var(--tint);}
+  .stats .cell:last-child{border-right:0}
+  .stats .n{font-size:19px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;letter-spacing:-0.5px;}
+  .stats .c{font-size:10.5px;line-height:1.5;color:var(--ink2);padding-top:3px;}
+
+  section{margin-top:26px;}
+  .shead{border-top:1px solid var(--ink);padding-top:8px;}
+  .shead .num{font-size:10.5px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;}
+  .shead .name{font-size:15.5px;font-weight:700;padding-left:7px;letter-spacing:-0.2px;}
+  .shead .note{font-size:10.5px;color:var(--ink3);padding-left:8px;}
+
+  .item{margin-top:14px;padding-top:2px;}
+  .item + .item{margin-top:15px;}
+  .tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:1.2px;color:var(--accent);border:1px solid var(--accent);padding:1px 5px;vertical-align:2px;}
+  .tag.re{color:var(--label);border-color:var(--label);}
+  .item h3{margin:6px 0 0;font-size:14px;line-height:1.5;font-weight:700;letter-spacing:-0.2px;}
+  .item h3 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);}
+  .cite{margin-top:4px;font-size:11px;line-height:1.6;color:var(--ink3);}
+  .body{margin-top:6px;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .check{margin-top:6px;padding-left:11px;border-left:2px solid var(--rule);font-size:11.5px;line-height:1.7;color:var(--ink2);}
+  .check b{color:var(--label);font-size:10.5px;letter-spacing:0.8px;}
+
+  ul.news{margin:12px 0 0;padding:0;list-style:none;}
+  ul.news li{padding:0 0 0 13px;position:relative;font-size:12.5px;line-height:1.78;margin-top:11px;}
+  ul.news li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:var(--accent);}
+  ul.news li b{font-weight:700;}
+  ul.news li .src{font-size:10.5px;color:var(--ink3);}
+  ul.news li .src a{color:var(--ink3);}
+
+  .lens{margin-top:13px;padding:15px 18px;background:var(--tint);border:1px solid var(--rule);}
+  .lens .h{font-size:10.5px;letter-spacing:1.2px;color:var(--label);font-weight:700;}
+  .lens h3{margin:5px 0 0;font-size:15px;line-height:1.45;font-weight:700;}
+  .lens p{margin:8px 0 0;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .lens p.counter{padding-left:11px;border-left:2px solid var(--accent);color:var(--ink2);font-size:11.5px;line-height:1.7;}
+  .lens p.counter b{color:var(--accent);font-size:10.5px;letter-spacing:0.8px;}
+
+  .setup{margin-top:13px;font-size:12.5px;line-height:1.78;}
+  .two{display:table;width:100%;margin-top:13px;border-collapse:collapse;}
+  .two .col{display:table-cell;width:50%;vertical-align:top;padding:13px 15px;border:1px solid var(--rule);}
+  .two .col:first-child{border-right:0;}
+  .two .ch{font-size:12px;font-weight:700;margin-bottom:7px;}
+  .two .a .ch{color:var(--accent);}
+  .two .b .ch{color:var(--label);}
+  .two p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .two p:last-child{margin-bottom:0}
+  .pt b{display:inline-block;margin-right:7px;font-size:11px;padding:0 5px;border:1px solid currentColor;vertical-align:1px}
+  .a .pt b{color:var(--accent)}.b .pt b{color:var(--label)}
+  .hyp{margin-top:13px;padding:13px 15px;border:1px solid var(--ink);}
+  .hyp .h{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:7px;}
+  .hyp p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .hyp p:last-child{margin-bottom:0}
+  .hyp b{color:var(--ink);margin-right:7px;}
+  .pred{display:block;margin-top:2px;color:var(--accent)}
+  .close{margin-top:12px;font-size:12.5px;line-height:1.78;}
+
+  footer{margin-top:24px;border-top:1px solid var(--ink);padding-top:12px;font-size:11px;line-height:1.75;color:var(--ink3);}
+  footer b{color:var(--ink2);}
+  a{color:var(--accent);}
+
+  @media print{
+    @page{size:A4;margin:13mm;}
+    body{background:#fff;font-size:8.7pt;}
+    .sheet{max-width:none;border:0;padding:0;}
+    .two,.hyp,.lead,.lens{break-inside:avoid;} .item,section{break-inside:auto;} .shead{break-after:avoid;}
+    a{text-decoration:none;}
+    .title{font-size:21pt;margin-top:4px;}
+    .title small{font-size:8.5pt;}
+    .eyebrow{font-size:7pt;}
+    .issueline{font-size:7.6pt;margin-top:6px;}
+    .blurb{font-size:8.2pt;line-height:1.6;margin-top:7px;}
+    .rules{margin-top:9px;}
+    .lead{margin-top:11px;padding:10px 12px;}
+    .lead h2{font-size:14.5pt;}
+    .lead p{font-size:8.5pt;line-height:1.6;margin-top:5px;}
+    .stats{margin-top:10px;}
+    .stats .cell{padding:8px 10px;}
+    .stats .n{font-size:12.5pt;}
+    .stats .c{font-size:7pt;line-height:1.4;}
+    section{margin-top:12px;}
+    .shead .num{font-size:7pt;}
+    .shead .name{font-size:11pt;}
+    .shead .note{font-size:7pt;}
+    .item{margin-top:8px;}
+    .item + .item{margin-top:8px;}
+    .tag{font-size:6.4pt;padding:0 4px;}
+    .item h3{font-size:9.4pt;line-height:1.4;margin-top:4px;}
+    .cite{font-size:7.2pt;line-height:1.45;margin-top:2px;}
+    .body{font-size:8.3pt;line-height:1.5;margin-top:3px;}
+    .check{font-size:7.6pt;line-height:1.46;margin-top:3px;padding-left:8px;}
+    .check b{font-size:7pt;}
+    ul.news{margin-top:8px;}
+    ul.news li{font-size:8.3pt;line-height:1.5;margin-top:6px;}
+    ul.news li .src{font-size:7pt;}
+    .lens{margin-top:8px;padding:9px 11px;}
+    .lens .h{font-size:7pt;}
+    .lens h3{font-size:10pt;}
+    .lens p{font-size:8.3pt;line-height:1.5;margin-top:5px;}
+    .lens p.counter{font-size:7.6pt;line-height:1.46;}
+    .setup{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    .two{margin-top:8px;}
+    .two .col{padding:9px 11px;}
+    .two .ch,.hyp .h{font-size:7.4pt;margin-bottom:5px;}
+    .two p,.hyp p{font-size:7.7pt;line-height:1.48;margin-bottom:3px;color:var(--ink2);}
+    .pt b{font-size:6.6pt;padding:0 3px;margin-right:4px;}
+    .hyp{margin-top:8px;padding:9px 11px;}
+    .hyp b{font-size:7.5pt;margin-right:4px;}
+    .pred{display:inline;margin-left:4px;}
+    .close{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    footer{margin-top:11px;padding-top:7px;font-size:7.1pt;line-height:1.55;}
+  }
+  @media (max-width:640px){
+    .sheet{padding:24px 18px 30px;}
+    .title{font-size:27px}
+    .stats,.stats .cell,.two,.two .col{display:block;width:100%;}
+    .stats .cell{border-right:0;border-bottom:1px solid var(--rule);}
+    .two .col:first-child{border-right:1px solid var(--rule);border-bottom:0;}
+    .two .col.b{margin-top:12px;border-top:1px solid var(--rule);}
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}}
+  :root[data-theme="dark"]{--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}
+  :root:not([data-theme="light"]) body{background:var(--bg);}
+</style>
+</head>
+<body>
+
+<div class="sheet">
+  <div class="eyebrow">글로벌 청년정책 브리프 · 매주 발행 · 제도와 거버넌스의 눈으로 읽는 청년정책</div>
+  <div class="title">글로벌 청년정책 브리프<small>Global Youth Policy Brief</small></div>
+  <div class="rules"><div></div></div>
+  <div class="issueline">제12호 &nbsp;·&nbsp; 2026. 12. 7. &nbsp;·&nbsp; 연구 4편 · 정책 5건 · 제도의 눈 1편 · 쟁점 1건</div>
+  <div class="blurb">국제기구와 주요국의 청년정책 동향을 한국 청년정책과 나란히 놓고, 행정학의 관점(제도, 거버넌스, 성과관리, 참여)에서 읽습니다. 같은 물음을 붙들고 있는 분을 찾습니다.</div>
+
+  <div class="lead">
+    <div class="kicker">이번 호의 쟁점</div>
+    <h2>청년정책 추진실적 평가와 청년 평가위원: 부처 평가는 무엇을 재고 무엇을 바꾸는가</h2>
+    <p>국무조정실은 해마다 중앙행정기관과 광역자치단체의 청년정책 추진실적을 평가합니다. 지난 4월 28일 제18차 청년정책조정위원회가 서면으로 심의한 2025년 평가는 중앙행정기관 47개와 광역자치단체 17개를 대상으로 했습니다. 중앙은 주요과제 추진실적 70%와 청년 소통·참여 성과 30%로 점수를 매겨 기관별·과제별 등급을 정하고, 광역은 순위를 정합니다. 상위 기관은 공개되고, 결과는 정부업무평가에 ±1점의 가감점으로 들어갑니다. 평가단의 청년 비율은 2024년 33%에서 2025년 50%로 올랐습니다. 중앙 평가단은 청년 20명과 전문가 20명입니다. 이번 호는 순위가 세부 성과 정보의 처리를 줄인다는 안구추적 실험, 정부업무평가 특정평가의 정합성을 따진 질적 메타분석, 그리고 성과측정의 여덟 가지 목적을 가른 고전으로 이 평가를 성과관리·측정의 관점에서 읽습니다. 스웨덴은 55개 지표로 청년의 생활여건을 해마다 정부에 보고하고, 호주는 청년참여전략의 9개 지표를 연차보고서로 점검하며, 영국은 청년보장 시범사업의 변화이론을 평가에 앞서 먼저 그렸습니다.</p>
+  </div>
+
+  <div class="stats">
+    <div class="cell"><div class="n">47개 · 17개</div><div class="c">2025년 청년정책 추진실적 평가의 대상 기관 수. 중앙행정기관 47개는 등급을, 광역자치단체 17개는 순위를 받는다<br>(청년기본법 19~34세 · 국무조정실 보도자료 2026. 4. 28.)</div></div>
+    <div class="cell"><div class="n">33% → 50%</div><div class="c">추진실적 평가단의 청년 평가위원 비율, 2024년에서 2025년. 중앙 평가단은 청년 20명·전문가 20명, 지자체 평가단은 청년 7명·전문가 12명<br>(청년 평가위원의 연령 기준은 보도자료에 없음 · 같은 자료)</div></div>
+    <div class="cell"><div class="n">−21%</div><div class="c">성과표에 순위 숫자를 붙였을 때 순위의 바탕이 되는 세부 성과 정보에 머문 응시 시간의 감소 폭. 전체 관찰 시간은 같았다<br>(대학생 153명, 결정 1,071건 · Hohensinn 외 2025)</div></div>
+  </div>
+
+  <section>
+    <div class="shead"><span class="num">01</span><span class="name">연구 동향</span><span class="note">최신 3편(국내 2 + 국제 1) + 다시 읽기 1편</span></div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://doi.org/10.46330/jkps.2025.09.25.3.1">정부업무평가의 제도적 정합성에 관한 서설적 연구: 특정평가에 대한 질적 메타분석 중심으로</a></h3>
+      <div class="cite">윤수재(2025), 『한국정책연구』 25(3), 1–30. 경인행정학회(KCI 등재). DOI 10.46330/jkps.2025.09.25.3.1 · 교보스콜라 상세 레코드와 DOI 등록으로 이중 확인, DOI가 가리키는 DBpia 레코드는 자동 접근 차단 · 초록 확보, 본문 미열람 · 청년을 다룬 연구가 아니며 청년정책 추진실적 평가가 가감점으로 반영되는 정부업무평가를 다룸 · 연령 정의: 해당 없음</div>
+      <div class="body">정부업무평가의 특정평가는 국무조정실이 중앙행정기관을 대상으로 주요정책, 규제혁신, 정부혁신, 정책소통 등의 부문을 평가하는 제도다. 2024년도 결과(2025. 1. 21.)를 보면 46개 기관을 대상으로 민간전문가 217명과 국민 39,094명이 참여했고, 주요정책 부문의 가감점 항목에 '청년정책 추진 및 청년참여·소통 확대 성과' 1점이 들어 있다. 청년정책 추진실적 평가의 결과는 이 항목으로 들어간다. 저자는 특정평가를 다룬 질적 연구 16편을 귀납적으로 다시 읽어, 제도의 실효성을 떨어뜨리는 요인을 안과 밖으로 나누었다. 초록에 따르면 <b>안에서는 평가 목적과 세부 평가 부문의 불일치, 평가 부문이 늘면서 생긴 통합성 저하와 업무 부담, 환류 체계의 경직성이 꼽혔다.</b> 밖에서는 제도 사이에 평가 대상이 겹치는 문제와 행정부 임기와 평가 주기가 어긋나는 문제가 효과를 떨어뜨리는 요인으로 나타났다. 저자는 특정평가의 거시 구조와 미시 운영을 함께 보고 제도를 다시 설계해야 한다고 본다. 국내 정부업무평가 연구가 개별 부문의 지표나 수용성을 다루어 온 데 비해, 이 연구는 기존 질적 연구를 모아 제도 전체의 정합성을 물은 점이 다르다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;메타분석의 대상이 질적 연구 16편이므로 결과는 그 연구들이 고른 사례와 시기에 묶여 있다. 평가 부문이 늘면 통합성이 떨어진다는 지적은 청년정책 가감점에도 해당한다. 가감점은 평가 부문을 하나 더 얹는 방식이기 때문이다. 다만 ±1점이 부처의 행동을 바꿀 만큼 큰지, 아니면 보도자료의 한 줄로 끝나는지는 이 연구로 알 수 없다. 환류의 경직성이 평가 설계의 문제인지 부처의 수용 태도의 문제인지도 이 연구로는 알 수 없다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국제</span>
+      <h3><a href="https://doi.org/10.1080/14719037.2025.2464761">Performance rankings reduce cognitive processing of underlying performance information</a></h3>
+      <div class="cite">Hohensinn, L., Willems, J., George, B. &amp; Van de Walle, S.(2025), <i>Public Management Review</i> 28, 498–520(온라인 2025. 2. 13., 권호와 쪽수는 Semantic Scholar 레코드, CC BY-NC-ND). DOI 10.1080/14719037.2025.2464761 · Semantic Scholar DOI 레코드와 KU Leuven 연구저장소 전문으로 이중 확인 · 전문 확보 · 청년을 다룬 연구가 아니며 성과 순위 일반을 다룸 · <a href="https://claude.ai/artifact/VWvFe84zdwHZNYBuTiGYMT">읽기 가이드 →</a></div>
+      <div class="body">공공부문은 여러 성과 차원을 하나의 점수로 묶어 순위로 공개하는 일이 많다. 저자들은 순위가 그 바탕이 되는 세부 성과 정보를 읽는 데 어떤 영향을 주는지를 안구추적 실험으로 검증했다. 함부르크 대학 학생 153명이 7개 나라의 대학 5곳씩을 비교해 교환 협력 상대를 고르는 과제를 수행했고, 결정은 모두 1,071건이다. 자료는 실제 상하이 대학 순위의 세부 지표다. 조건은 세 가지다. 순위 없이 알파벳순, 알파벳순에 순위 숫자를 추가, 순위순 정렬에 순위 숫자를 추가다. <b>순위 숫자를 붙이자 세부 성과 정보에 머문 응시 시간이 기준집단의 약 5.2초에서 약 1.1초(21%) 줄었다. 순위순으로 정렬한 조건에서는 약 1.0초(19%) 줄었다.</b> 전체 관찰 시간은 조건 사이에 차이가 없었다. 주의의 총량이 아니라 배분이 바뀐 것이다. 저자들은 이를 순위가 세부 정보를 대신하는 대체 효과라고 부른다. 순위순 정렬은 상위 기관에 주의를 더 모았고, 인지 양식은 이 효과를 유의하게 조절하지 못했다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;참가자는 한 대학의 학생이고 과제는 가상이다. 부처의 실무자나 국회의원이 같은 표를 볼 때도 같은 결과가 나올지는 검증되지 않았다. 순위 숫자를 더한 조건은 정보가 하나 더 늘어난 조건이기도 해서, 순위의 효과와 추가 정보의 효과가 완전히 분리되지 않았다. 응시 시간은 처리의 양을 재지 질을 재지 않는다. 그래도 이 실험은 등급과 순위를 공개하는 평가가 무엇을 잃는지를 자료로 보여 준다. 청년정책 추진실적 평가의 결과가 보도에서 '장관급 1위 문체부'로 요약되는 것은 저자들이 말한 대체 효과의 한 모습일 수 있다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag re">국내 · 제5호 재참조</span>
+      <h3><a href="https://doi.org/10.26847/mspa.2025.35.2.1">성과측정 역설(PMX)의 통제, 무엇이 필요한가: 청년정책을 중심으로</a></h3>
+      <div class="cite">이정욱(2025), 『현대사회와 행정』 35(2), 1–32. 한국국정관리학회(KCI 등재). DOI 10.26847/mspa.2025.35.2.1 · 제5호에 실은 논문을 이번 쟁점에 맞춰 다시 참조 · 국회도서관 수록 발표문(한이정·이정욱, 2024)으로 본문 확인, 게재본은 교보스콜라 레코드로 확인 · 연령 정의: 각 광역자치단체의 조례 기준(시행계획 자료)</div>
+      <div class="body">이 연구는 제5호에서 청년영향평가를 다룰 때 실었다. 이번 호에서는 부처 평가가 재는 '실적'이 어떤 자료인지를 묻기 위해 다시 참조한다. 저자는 17개 광역자치단체의 2023년 청년정책 시행계획에 담긴 1,528개 사업의 성과지표를 코딩해, 포괄성 부족, 결과측정의 한계, 측정산식·목표치 문제의 세 유형으로 성과측정 역설을 쟀다. <b>사업의 77.2%가 적어도 한 유형에 해당했고, 결과측정의 한계가 47.1%로 가장 많았다.</b> 위계선형모형에서 대상이 구체적인 사업, 직접사업, 현금사업은 역설이 적었고, 조정기제가 강하고 청년센터가 갖추어진 광역에서도 적었다. 단체장의 관심은 역설을 키웠다. 발표문은 이 결과를 추진체계가 갖추어지기 전의 관심이 담당 부서의 부담이 되었을 가능성으로 해석한다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;광역의 시행계획을 분석한 결과이므로 중앙행정기관의 추진실적에 그대로 옮길 수 없다. 그러나 중앙과 광역의 추진실적 평가는 같은 시행계획의 성과지표를 재료로 삼는다. 사업의 넷 중 셋이 결과를 재지 못하는 지표를 달고 있다면, 그 지표로 매긴 등급과 순위가 무엇을 재는지가 먼저 물어야 할 질문이 된다. 성과지표가 없는 사업을 역설 없음으로 처리한 코딩은 역설을 과소 추정했을 수 있다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag re">다시 읽기</span>
+      <h3><a href="https://doi.org/10.1111/1540-6210.00322">Why Measure Performance? Different Purposes Require Different Measures</a></h3>
+      <div class="cite">Behn, R. D.(2003), <i>Public Administration Review</i> 63(5), 586–606. DOI 10.1111/1540-6210.00322 · Semantic Scholar DOI 레코드(인용 1,499회)와 유럽평의회 사이트에 올라온 전문으로 이중 확인 · 전문 확보 · 청년을 다룬 연구가 아님</div>
+      <div class="body">저자는 공공관리자가 성과를 재는 목적을 여덟 가지로 나눈다. 평가, 통제, 예산, 동기부여, 홍보, 축하, 학습, 개선이다. 목적마다 맞는 측정치가 다르다. 평가에는 투입과 외부 요인을 함께 본 결과 측정치가, 동기부여에는 생산 목표와 견줄 거의 실시간의 산출 측정치가, 홍보에는 시민이 이해하는 쉬운 측면이, 학습에는 기대에서 벗어난 편차를 드러내는 세분화된 자료가 필요하다. <b>저자는 개선이 유일한 진짜 목적이고 나머지 일곱은 그 수단이라고 적는다.</b> 측정 자체는 아무것도 이루지 못하며 누군가 그것을 써야 효과가 난다고도 밝힌다. 조직은 결과를 만들지 않고 산출을 만든다는 문장은 평가와 동기부여를 한 지표로 겸할 수 없다는 뜻이다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;여덟 목적은 경험 연구의 결과가 아니라 저자의 분류다. 목적이 다르면 측정치가 달라야 한다는 주장은 한 평가가 여러 목적을 겸할 때 무엇을 먼저 희생하는지를 말해 주지 않는다. 청년정책 추진실적 평가는 등급으로 평가하고, 가감점으로 동기를 주고, 우수기관 공개로 홍보하고, 청년의 날 포상으로 축하한다. 학습과 개선을 위한 세분화된 자료가 어디에 공개되는지는 보도자료에 없다. 저자의 틀로 보면 이 평가는 여덟 목적 가운데 앞의 여섯에 치우쳐 있다.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">02</span><span class="name">정책·제도 동향</span><span class="note">국제 3건 + 국내 2건</span></div>
+    <ul class="news">
+      <li><b>[국내] 2025년 청년정책 추진실적 평가 결과, 제18차 청년정책조정위원회 서면 심의(4. 28.). 청년 평가위원 비율 33%에서 50%로.</b> 중앙행정기관 47개는 주요과제 추진실적 70%와 청년 소통·참여 성과 30%로 평가해 기관별·과제별 등급을 매겼고, 광역자치단체 17개는 7개 분야에서 1개씩 낸 119개 우수과제로 순위를 정했다. 중앙 평가단은 청년 20명과 전문가 20명, 지자체 평가단은 청년 7명과 전문가 12명이다. 장관급 우수기관은 문체부, 교육부, 국토부, 과기부, 중기부, 차관급은 데이터처, 산림청, 법제처, 농진청, 병무청, 지자체는 충남, 서울, 광주, 경북, 부산이다. 결과는 정부업무평가에 ±1점의 가감점으로 반영되고, 우수 지자체와 분야별 우수사업은 청년의 날(9. 19.) 계기에 포상한다. 같은 회의가 심의한 2026년 시행계획은 중앙 389개 과제 약 29.9조 원, 광역 1,563개 사업 6조 3,532억 원이다. 가감점은 2024년도 정부업무평가 결과에서도 주요정책 부문의 '청년정책 추진 및 청년참여·소통 확대 성과' 1점으로 확인된다. 평가 기준표, 과제별 등급, 하위 기관의 결과는 공개 자료에 없다. 보도자료 원문(PDF)으로 확인했다. <span class="src"><a href="https://www.opm.go.kr/opm/news/press-release.do?mode=download&amp;articleNo=162108&amp;attachNo=153785">국무조정실 보도자료(4. 28.)</a> · <a href="https://www.evaluation.go.kr/upload2/atch/eval/20250402152651038.pdf">2024년도 정부업무평가 결과(2025. 1. 21.)</a> · <a href="https://zdnet.co.kr/view/?no=20260429172519">지디넷코리아(4. 29.)</a></span></li>
+      <li><b>[국내] 제2차 청년정책 기본계획(2026~2030), 정부업무평가에 부처별 청년정책 추진실적·성과 반영을 확대하고 청년의 삶 실태조사를 격년으로 고도화.</b> 지난해 12월 26일 제17차 청년정책조정위원회가 확정한 기본계획의 향후 계획은 "정부업무평가에 기본계획 등 부처별 청년정책 추진실적·성과 반영 확대"와 평가결과 환류를 통한 정책 개선을 적었다. 국무조정실 청년정책조정실장이 주재하는 부처 청년정책 책임관회의를 수시로 열고, 청년신문고와 온라인 투표 게시판으로 청년의 정책 체감과 평가를 점검한다. 청년의 삶 실태조사는 설문을 세분화해 2026년부터 격년으로 실시한다. 같은 회의는 2025년 추진실적 평가계획을 서면으로 심의했다. 반영을 어떻게 확대할지, 가감점의 폭을 바꿀지는 기본계획 본문에 없다. 보도에 따르면 국무조정실은 8월에 청년체감도 지수 개발 연구용역을 발주하고 주요 사업 20여 개의 체감도 시범평가를 진행했으며, 지수를 사업 정리와 확대의 근거로 삼을 방침이다(보도 1건, 1차 출처 미확인). 기본계획 본문(PDF)과 정책브리핑으로 확인했다. 청년기본법은 청년을 19세 이상 34세 이하로 정의한다. <span class="src"><a href="https://www.opm.go.kr/_res/opm/etc/opm_youth_plan2.pdf">제2차 기본계획 본문</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148957171">정책브리핑(2025. 12. 26.)</a> · <a href="https://biz.sbs.co.kr/amp/article/20000327323">SBS Biz(8. 7., 보도)</a></span></li>
+      <li><b>[국제] 스웨덴: 청년·시민사회청(MUCF), 청년정책 추적 체계의 연차 보고서 「Ung idag 2026」 발간(9. 30.). 16~24세의 56%가 불안이나 걱정을 겪는다고 답했다.</b> 보고서는 청년정책 추적 체계(ungdomspolitiska uppföljningssystemet)의 일부로 해마다 정부에 보고된다. 2026년 판은 생활여건 종합편(2026:1)과 13~25세의 여가편(2026:2)으로 나뉜다. 바탕이 되는 지표 시스템 Ung idag는 13~25세를 대상으로 노동·주거, 경제·사회적 취약성, 건강, 영향력·대표성, 문화·여가, 교육의 6개 영역에 약 55개 지표를 두고, 고용청, 통계청, 공중보건청 등 11개 기관의 자료를 받는다. 기관의 실적이 아니라 청년의 생활여건을 재는 체계다. 정신적 어려움을 겪는다는 응답은 여성 71%, 남성 43%였다. 보도자료의 연령 표기는 16~24세와 16~25세가 섞여 있다. <span class="src"><a href="https://www.mucf.se/om-oss/pressmeddelanden/ny-rapport-7-av-10-tjejer-har-psykiska-besvar">MUCF 보도자료(9. 30.)</a> · <a href="https://ungidag.se/">Ung idag 지표 시스템</a></span></li>
+      <li><b>[국제] 호주: 청년사무국(Office for Youth), 청년참여전략 「Engage!」의 두 번째 연차보고서 「Impacts and insights 2025–26」 발간. 3개 과제와 9개 지표로 점검한다.</b> 2024년 3월 시작한 전략은 청년을 인정하고 경청하기, 청년이 정부와 소통하도록 역량 키우기, 정부가 청년과 함께 일하도록 지원하기의 3개 과제를 두고 9개 지표로 진척을 잰다. 첫 보고서(2024–25)에서 정책에 영향을 주었다고 느낀 참가자는 59%, 정부가 청년의 의견을 고려한다고 느낀 청년은 45%, 청년 참여를 지원받았다고 답한 부처·기관은 82%였고, 9개 지표 가운데 3개는 자료가 없었다. 청년운영위원회는 12~25세 14명으로 임기 2년이며 해마다 절반을 바꾼다. 2025년 전국청년조사에는 2,333명이 참여했다. 두 번째 보고서의 수치와 발행일은 공지에 없어 확인하지 못했다. 연령 정의는 12~25세, 자문그룹은 16~25세다. <span class="src"><a href="https://www.education.gov.au/node/20776">교육부 공지</a> · <a href="https://www.youth.gov.au/node/283">Engage! 연차보고서 2024–25</a></span></li>
+      <li><b>[국제] 영국: 노동연금부, 청년보장 시범사업 8곳을 포함한 「Get Britain Working」 17개 트레일블레이저의 변화이론과 시스템 지도를 본평가에 앞서 발표(6. 25.).</b> 연구보고서 1141호(Verian 수행)는 2025년 5~9월 사례연구 19건, 워크숍 19회(185명), 후속 인터뷰 52건으로 지역별 변화이론과 프로그램 전체의 변화이론을 만들었다. 이 자료는 본평가의 기준선이 되고, 초기 가정이 유지되는지를 정책 주기 동안 점검하는 데 쓰인다. 보고서는 지역마다 목표치가 다르고 효과의 귀속이 어려워 지역 간 비교가 힘들다고 적었고, 여러 지역이 고용 성과보다 통합, 신뢰, 웰빙 같은 중간 성과를 먼저 기대한다고 밝혔다. 측정에 앞서 무엇을 잴지를 지역과 함께 정한 설계다. 청년보장 트레일블레이저는 대체로 18~21세를 대상으로 한다. <span class="src"><a href="https://www.gov.uk/government/publications/get-britain-working-trailblazers-theories-of-change-and-system-mapping/get-britain-working-trailblazers-theories-of-change-and-system-mapping">DWP 연구보고서 1141(6. 25.)</a></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">03</span><span class="name">제도의 눈</span><span class="note">이번 호의 렌즈: 성과관리·측정</span></div>
+    <div class="lens">
+      <div class="h">평가자는 바뀌었고 지표는 그대로다</div>
+      <h3>추진실적 평가는 평가·동기부여·홍보·축하의 네 목적을 한 점수로 겸하고, 학습의 자료는 밖으로 나오지 않는다</h3>
+      <p>성과관리·측정의 관점에서 보면 청년정책 추진실적 평가는 세 가지를 한꺼번에 한다. 47개 기관에 등급을 매기고(평가), 그 등급을 정부업무평가의 ±1점으로 바꾸며(동기부여), 상위 기관을 공개하고 포상한다(홍보·축하). 벤의 분류로는 여덟 목적 가운데 앞의 여섯이다. 학습과 개선에 필요한 세분화된 자료, 곧 과제별 등급과 하위 기관의 결과, 평가 기준표는 공개 자료에 없다. 2025년 평가에서 달라진 것은 평가자의 구성이다. 청년 평가위원이 절반이 되었다. 달라지지 않은 것은 평가의 재료다. 중앙과 광역의 평가는 시행계획의 성과지표와 추진실적을 재료로 삼는데, 이정욱은 광역 시행계획 사업의 77.2%에서 측정 역설을 보고했다. 평가자를 바꾸는 일은 같은 지표를 누가 읽느냐를 바꾼다. 무엇을 재느냐는 그대로다. 호헨진 외의 실험은 여기에 한 가지를 더한다. 등급과 순위가 공개되면 읽는 사람의 주의는 순위로 옮겨 가고 세부 정보에 머무는 시간은 5분의 1이 줄었다. '장관급 1위 문체부'라는 보도가 그 예다. 윤수재는 특정평가의 부문이 늘수록 통합성이 떨어지고 환류가 굳는다고 정리했다. 청년정책 가감점은 그 부문을 하나 더 얹는다. 스웨덴과 호주는 다른 길을 보여 준다. 스웨덴은 기관의 실적이 아니라 청년의 생활여건을 55개 지표로 재어 정부에 보고하고, 호주는 청년이 정부에 영향을 주었다고 느끼는지를 지표로 두되 자료가 없는 칸을 없다고 적는다. 영국은 재기 전에 무엇을 잴지를 지역과 먼저 정했다. 한국의 제도적 공백은 평가의 결과가 등급과 가감점으로만 나가고, 어느 과제가 왜 낮은 등급을 받았는지가 부처 밖으로 나오지 않는다는 점이라고 본다. 제2차 기본계획이 적은 '반영 확대'가 가감점의 폭을 키우는 쪽이라면 앞의 여섯 목적은 더 강해지고 뒤의 둘은 그대로 남는다.</p>
+      <p class="counter"><b>반대 해석</b> &nbsp;청년 평가위원 50%는 지표를 바꾸지 않아도 무엇이 성과로 읽히는지를 바꿀 수 있다. 청년 소통·참여 성과 30%는 청년이 직접 매기는 항목에 가깝다. ±1점은 작지만 부처가 보도자료를 내는 것을 보면 유인으로 작동한다. 과제별 등급을 공개하면 부처가 지표를 더 보수적으로 잡을 수도 있다. 호헨진 외의 참가자는 학생이고, 부처 담당자는 순위보다 자기 과제의 등급을 먼저 볼 것이다. 스웨덴의 지표 체계는 기관의 책임을 묻지 못한다는 다른 공백이 있다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">04</span><span class="name">쟁점 노트</span><span class="note">추진실적 평가의 등급 공개와 가감점은 부처를 움직이는가: 유인 설계론과 학습 환류론</span></div>
+    <div class="setup">유인 설계론은 등급을 공개하고 정부업무평가에 연결해야 부처가 청년정책에 자원을 쓴다고 본다. 학습 환류론은 등급과 가감점이 부처의 보고 행태만 바꾸고 사업은 바꾸지 못하므로, 과제별 결과와 평가 근거를 부처 안팎에 돌려주는 환류가 먼저라고 본다. 두 입장은 청년 평가위원 50%가 무엇을 바꾸는지에도 다르게 답한다.</div>
+    <div class="two">
+      <div class="col a"><div class="ch">등급 공개와 가감점이 부처를 움직인다</div>
+        <p class="pt"><b>근거</b>우수기관으로 뽑힌 부처는 이튿날 실적과 2026년 계획(문체부 41개 과제·2,380억 원)을 보도자료로 냈다. 제2차 기본계획은 정부업무평가 반영 확대를 과제로 적었다. 청년 소통·참여 성과 30%는 청년 평가위원이 직접 매기는 항목이다.</p>
+        <p class="pt"><b>사례</b>호주는 청년이 정부에 영향을 주었다고 느끼는 비율(59%)을 지표로 두고 해마다 공개한다. 일본 こども家庭庁은 모든 사업의 최종 지출처를 공개하기로 했다(제11호).</p>
+        <p class="pt"><b>함의</b>성과는 하위 등급 부처의 다음 해 과제 수와 예산 변화, 청년 소통·참여 항목 점수의 변화, 가감점이 정부업무평가 순위를 실제로 바꾼 횟수로 잰다.</p></div>
+      <div class="col b"><div class="ch">환류 없는 등급은 보고를 바꾼다</div>
+        <p class="pt"><b>근거</b>광역 시행계획 사업의 77.2%가 측정 역설을 안고 있다(이정욱 2025). 순위는 세부 정보의 처리를 21% 줄였다(Hohensinn 외 2025). 특정평가는 부문이 늘수록 통합성이 떨어지고 환류가 굳는다(윤수재 2025). 측정은 누군가 써야 효과가 난다(Behn 2003).</p>
+        <p class="pt"><b>사례</b>스웨덴은 기관 등급 없이 55개 지표로 생활여건을 정부에 보고한다. 영국은 평가에 앞서 지역별 변화이론과 기준선을 먼저 정했다.</p>
+        <p class="pt"><b>함의</b>성과는 과제별 등급과 평가 기준표의 공개 여부, 시행계획 성과지표 가운데 결과지표의 비율 변화, 부처 책임관회의에서 평가 결과가 안건이 된 횟수로 잰다.</p></div>
+    </div>
+    <div class="hyp"><div class="h">경쟁 가설: 청년 평가위원 50%와 등급 공개는 무엇을 바꾸는가</div>
+      <p><b>H1 유인</b>등급과 가감점이 부처의 자원 배분을 바꾼다<span class="pred">맞다면 → 2025년 하위 등급 기관의 2027년 시행계획에서 청년정책 과제 수와 예산이 다른 기관보다 더 늘고, 청년 소통·참여 항목 점수가 오른다.</span></p>
+      <p><b>H2 보고</b>부처는 지표와 보고서를 평가 기준에 맞추고 사업은 그대로 둔다<span class="pred">맞다면 → 시행계획 성과지표가 산출 중심으로 더 수렴하고, 등급과 청년의 삶 실태조사의 체감 지표 사이에 상관이 낮게 나타난다.</span></p>
+      <p><b>H3 대체</b>공개 순위가 세부 결과를 가려 환류는 일어나지 않는다<span class="pred">맞다면 → 보도와 국회 자료는 상위 기관만 인용하고, 과제별 등급과 평가 기준표의 공개 요구는 제기되지 않으며, 2027년 평가 방식은 등급·가감점 중심으로 유지된다.</span></p></div>
+    <div class="close">세 가설은 2026년 추진실적 평가 결과(2027년 상반기), 2027년 시행계획의 기관별 과제 수와 예산, 제2차 기본계획의 '반영 확대'가 어떤 형태로 구체화되는지로 가려볼 수 있다. 이 브리프는 정부업무평가 결과에서 청년정책 가감점의 반영, 청년의 삶 실태조사 2026년 결과, 호주 「Impacts and insights 2025–26」의 지표 수치를 계속 추적한다.</div>
+  </section>
+
+  <footer>
+    <b>발행·편집</b> 오지은 (연세대 공공문제연구소 전문연구원 · 행정학 박사) &nbsp;·&nbsp; 매주 월요일 오전 9시 &nbsp;·&nbsp; 아카이브 <a href="https://oje81.github.io/youth/">oje81.github.io/youth</a><br>
+    다음 호 예고 · 청년의 날과 청년주간: 기념일은 참여를 만드는가, 참여·대표성의 렌즈로<br>
+    제보·기고, 그리고 브리프를 함께 받으실 분(성함·소속·이메일) 추천은 편집인에게 회신해 주세요. 수신을 원치 않으시면 알려주시면 바로 제외하겠습니다.<br>
+    이 브리프는 Claude(Anthropic)와 함께 만듭니다. 무엇을 실을지와 어떻게 읽을지는 편집인이 정합니다.
+  </footer>
+</div>
+
+</body>
+</html>
