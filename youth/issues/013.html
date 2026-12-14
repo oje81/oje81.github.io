@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글로벌 청년정책 브리프 제13호</title>
+<style>
+  :root{
+    --bg:#F7F4EE; --card:#FFFFFF; --ink:#1F1B16; --ink2:#5C554B; --ink3:#8A8276;
+    --accent:#B4482A; --label:#3D5A80; --rule:#D9D2C6; --tint:#F1EBE1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .sheet{max-width:820px;margin:0 auto;background:var(--card);border-left:1px solid var(--rule);border-right:1px solid var(--rule);padding:34px 44px 40px 44px;}
+
+  .eyebrow{font-size:10.5px;letter-spacing:2.2px;color:var(--accent);font-weight:700;}
+  .title{font-size:34px;line-height:1.15;font-weight:700;letter-spacing:-0.5px;margin-top:7px;}
+  .title small{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:var(--ink3);margin-top:4px;}
+  .rules{margin-top:13px;border-top:2px solid var(--accent);}
+  .rules div{border-top:1px solid var(--rule);margin-top:3px;}
+  .issueline{margin-top:9px;font-size:11.5px;color:var(--ink3);letter-spacing:0.4px;}
+  .blurb{margin-top:11px;font-size:12.5px;line-height:1.75;color:var(--ink2);max-width:62ch;}
+
+  .lead{margin-top:24px;padding:18px 20px;background:var(--tint);border:1px solid var(--rule);border-left:4px solid var(--accent);}
+  .lead .kicker{font-size:10.5px;letter-spacing:1.6px;color:var(--label);font-weight:700;}
+  .lead h2{margin:7px 0 0;font-size:21px;line-height:1.4;font-weight:700;letter-spacing:-0.3px;}
+  .lead p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--ink2);}
+
+  .stats{display:table;width:100%;margin-top:16px;border:1px solid var(--rule);border-collapse:collapse;}
+  .stats .cell{display:table-cell;width:33.33%;padding:12px 14px;border-right:1px solid var(--rule);vertical-align:top;background:var(--tint);}
+  .stats .cell:last-child{border-right:0}
+  .stats .n{font-size:19px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;letter-spacing:-0.5px;}
+  .stats .c{font-size:10.5px;line-height:1.5;color:var(--ink2);padding-top:3px;}
+
+  section{margin-top:26px;}
+  .shead{border-top:1px solid var(--ink);padding-top:8px;}
+  .shead .num{font-size:10.5px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;}
+  .shead .name{font-size:15.5px;font-weight:700;padding-left:7px;letter-spacing:-0.2px;}
+  .shead .note{font-size:10.5px;color:var(--ink3);padding-left:8px;}
+
+  .item{margin-top:14px;padding-top:2px;}
+  .item + .item{margin-top:15px;}
+  .tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:1.2px;color:var(--accent);border:1px solid var(--accent);padding:1px 5px;vertical-align:2px;}
+  .tag.re{color:var(--label);border-color:var(--label);}
+  .item h3{margin:6px 0 0;font-size:14px;line-height:1.5;font-weight:700;letter-spacing:-0.2px;}
+  .item h3 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);}
+  .cite{margin-top:4px;font-size:11px;line-height:1.6;color:var(--ink3);}
+  .body{margin-top:6px;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .check{margin-top:6px;padding-left:11px;border-left:2px solid var(--rule);font-size:11.5px;line-height:1.7;color:var(--ink2);}
+  .check b{color:var(--label);font-size:10.5px;letter-spacing:0.8px;}
+
+  ul.news{margin:12px 0 0;padding:0;list-style:none;}
+  ul.news li{padding:0 0 0 13px;position:relative;font-size:12.5px;line-height:1.78;margin-top:11px;}
+  ul.news li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:var(--accent);}
+  ul.news li b{font-weight:700;}
+  ul.news li .src{font-size:10.5px;color:var(--ink3);}
+  ul.news li .src a{color:var(--ink3);}
+
+  .lens{margin-top:13px;padding:15px 18px;background:var(--tint);border:1px solid var(--rule);}
+  .lens .h{font-size:10.5px;letter-spacing:1.2px;color:var(--label);font-weight:700;}
+  .lens h3{margin:5px 0 0;font-size:15px;line-height:1.45;font-weight:700;}
+  .lens p{margin:8px 0 0;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .lens p.counter{padding-left:11px;border-left:2px solid var(--accent);color:var(--ink2);font-size:11.5px;line-height:1.7;}
+  .lens p.counter b{color:var(--accent);font-size:10.5px;letter-spacing:0.8px;}
+
+  .setup{margin-top:13px;font-size:12.5px;line-height:1.78;}
+  .two{display:table;width:100%;margin-top:13px;border-collapse:collapse;}
+  .two .col{display:table-cell;width:50%;vertical-align:top;padding:13px 15px;border:1px solid var(--rule);}
+  .two .col:first-child{border-right:0;}
+  .two .ch{font-size:12px;font-weight:700;margin-bottom:7px;}
+  .two .a .ch{color:var(--accent);}
+  .two .b .ch{color:var(--label);}
+  .two p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .two p:last-child{margin-bottom:0}
+  .pt b{display:inline-block;margin-right:7px;font-size:11px;padding:0 5px;border:1px solid currentColor;vertical-align:1px}
+  .a .pt b{color:var(--accent)}.b .pt b{color:var(--label)}
+  .hyp{margin-top:13px;padding:13px 15px;border:1px solid var(--ink);}
+  .hyp .h{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:7px;}
+  .hyp p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .hyp p:last-child{margin-bottom:0}
+  .hyp b{color:var(--ink);margin-right:7px;}
+  .pred{display:block;margin-top:2px;color:var(--accent)}
+  .close{margin-top:12px;font-size:12.5px;line-height:1.78;}
+
+  footer{margin-top:24px;border-top:1px solid var(--ink);padding-top:12px;font-size:11px;line-height:1.75;color:var(--ink3);}
+  footer b{color:var(--ink2);}
+  a{color:var(--accent);}
+
+  @media print{
+    @page{size:A4;margin:13mm;}
+    body{background:#fff;font-size:8.7pt;}
+    .sheet{max-width:none;border:0;padding:0;}
+    .two,.hyp,.lead,.lens{break-inside:avoid;} .item,section{break-inside:auto;} .shead{break-after:avoid;}
+    a{text-decoration:none;}
+    .title{font-size:21pt;margin-top:4px;}
+    .title small{font-size:8.5pt;}
+    .eyebrow{font-size:7pt;}
+    .issueline{font-size:7.6pt;margin-top:6px;}
+    .blurb{font-size:8.2pt;line-height:1.6;margin-top:7px;}
+    .rules{margin-top:9px;}
+    .lead{margin-top:11px;padding:10px 12px;}
+    .lead h2{font-size:14.5pt;}
+    .lead p{font-size:8.5pt;line-height:1.6;margin-top:5px;}
+    .stats{margin-top:10px;}
+    .stats .cell{padding:8px 10px;}
+    .stats .n{font-size:12.5pt;}
+    .stats .c{font-size:7pt;line-height:1.4;}
+    section{margin-top:12px;}
+    .shead .num{font-size:7pt;}
+    .shead .name{font-size:11pt;}
+    .shead .note{font-size:7pt;}
+    .item{margin-top:8px;}
+    .item + .item{margin-top:8px;}
+    .tag{font-size:6.4pt;padding:0 4px;}
+    .item h3{font-size:9.4pt;line-height:1.4;margin-top:4px;}
+    .cite{font-size:7.2pt;line-height:1.45;margin-top:2px;}
+    .body{font-size:8.3pt;line-height:1.5;margin-top:3px;}
+    .check{font-size:7.6pt;line-height:1.46;margin-top:3px;padding-left:8px;}
+    .check b{font-size:7pt;}
+    ul.news{margin-top:8px;}
+    ul.news li{font-size:8.3pt;line-height:1.5;margin-top:6px;}
+    ul.news li .src{font-size:7pt;}
+    .lens{margin-top:8px;padding:9px 11px;}
+    .lens .h{font-size:7pt;}
+    .lens h3{font-size:10pt;}
+    .lens p{font-size:8.3pt;line-height:1.5;margin-top:5px;}
+    .lens p.counter{font-size:7.6pt;line-height:1.46;}
+    .setup{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    .two{margin-top:8px;}
+    .two .col{padding:9px 11px;}
+    .two .ch,.hyp .h{font-size:7.4pt;margin-bottom:5px;}
+    .two p,.hyp p{font-size:7.7pt;line-height:1.48;margin-bottom:3px;color:var(--ink2);}
+    .pt b{font-size:6.6pt;padding:0 3px;margin-right:4px;}
+    .hyp{margin-top:8px;padding:9px 11px;}
+    .hyp b{font-size:7.5pt;margin-right:4px;}
+    .pred{display:inline;margin-left:4px;}
+    .close{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    footer{margin-top:11px;padding-top:7px;font-size:7.1pt;line-height:1.55;}
+  }
+  @media (max-width:640px){
+    .sheet{padding:24px 18px 30px;}
+    .title{font-size:27px}
+    .stats,.stats .cell,.two,.two .col{display:block;width:100%;}
+    .stats .cell{border-right:0;border-bottom:1px solid var(--rule);}
+    .two .col:first-child{border-right:1px solid var(--rule);border-bottom:0;}
+    .two .col.b{margin-top:12px;border-top:1px solid var(--rule);}
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}}
+  :root[data-theme="dark"]{--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}
+  :root:not([data-theme="light"]) body{background:var(--bg);}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="eyebrow">글로벌 청년정책 브리프 · 매주 발행 · 제도와 거버넌스의 눈으로 읽는 청년정책</div>
+  <div class="title">글로벌 청년정책 브리프<small>Global Youth Policy Brief</small></div>
+  <div class="rules"><div></div></div>
+  <div class="issueline">제13호 &nbsp;·&nbsp; 2026. 12. 14. &nbsp;·&nbsp; 연구 4편 · 정책 5건 · 제도의 눈 1편 · 쟁점 1건</div>
+  <div class="blurb">국제기구와 주요국의 청년정책 동향을 한국 청년정책과 나란히 놓고, 행정학의 관점(제도, 거버넌스, 성과관리, 참여)에서 읽습니다. 같은 물음을 붙들고 있는 분을 찾습니다.</div>
+
+  <div class="lead">
+    <div class="kicker">이번 호의 쟁점</div>
+    <h2>청년의 날과 청년주간: 기념일은 참여를 만드는가</h2>
+    <p>청년기본법 제7조는 청년의 날과 그날부터 한 주의 청년주간을 둡니다. 날짜는 대통령령이 9월 셋째 주 토요일로 정했습니다. 올해 9월 19일의 일곱 번째 기념식은 청와대 영빈관에서 150명 규모로 열렸습니다. 2024년 KBS 공개홀의 500명, 2025년 청와대 녹지원의 300명에서 해마다 줄었고, 그 대신 팝업트럭이 9월 4일부터 광주, 천안, 수원, 대구, 강릉, 서울의 여섯 곳을 돌았습니다. 대통령은 기념사에서 청년정책 전담 조직을 고민하고 있다고 말했습니다. 닷새 앞서 복지부, 권익위, 법무부, 성평등가족부의 2030 청년자문단 60명은 합동 세미나에서 19~34세 청년이 1년 동안 낸 국민신문고 민원 41만 건의 분석을 들었습니다. 기념일은 청년에게 의견을 묻는 날입니다. 이번 호는 묻는 일과 답하는 일 사이를 참여·대표성의 관점에서 읽습니다. 대구 청년정책네트워크의 참여 경험, 제주 청년의 정책 인지에서 참여까지의 단계, 네덜란드 로테르담의 CLEAR 틀 적용 연구, 그리고 참여 제도의 실패를 진단하는 고전을 붙입니다. 남아프리카공화국은 1976년 봉기 50주년의 청년의 날을, 유엔은 8월 12일 세계 청년의 날을, 유럽연합은 격년의 유럽청년주간을 두고 있습니다.</p>
+  </div>
+
+  <div class="stats">
+    <div class="cell"><div class="n">500 → 300 → 150명</div><div class="c">청년의 날 기념식 참석 규모, 2024년 KBS 공개홀에서 2025년 청와대 녹지원, 2026년 청와대 영빈관까지. 2026년 참석 신청은 청년기본법상 청년에게 열렸다<br>(청년기본법 19~34세 · 2024년은 국무조정실 보도자료, 2025·2026년은 보도 2건 교차)</div></div>
+    <div class="cell"><div class="n">41만여 건</div><div class="c">2025년 7월부터 2026년 6월까지 19~34세 청년이 국민신문고에 낸 민원 건수. 국민권익위원회가 병역, 취업, 자산형성, 주거, 출산·육아의 5개 분야로 나누어 청년자문단 합동 세미나에서 발표했다<br>(청년기본법 19~34세 · 보건복지부 보도자료 2026. 9. 15.)</div></div>
+    <div class="cell"><div class="n">60.9%</div><div class="c">제주 청년 가운데 다섯 개 청년정책을 제대로 알지 못하는 '비인지' 단계에 머문 비율. 인지 단계에서 이미 격차가 생긴다<br>(제주 청년사회경제실태조사 2025 · 연령 범위는 초록에 없음 · 이민주·박민진 2026)</div></div>
+  </div>
+
+  <section>
+    <div class="shead"><span class="num">01</span><span class="name">연구 동향</span><span class="note">최신 3편(국내 2 + 국제 1) + 다시 읽기 1편</span></div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://doi.org/10.22417/dpss.2026.4.19.1.327">대구 청년정책 거버넌스에서의 청년 참여: 대구 청년정책 네트워크 사례 분석</a></h3>
+      <div class="cite">강지원·김효은·박시은·윤현서·김정원(2026), 『사회과학 담론과 정책』 19(1), 327–354. 경북대학교 사회과학연구원(KCI 등재). DOI 10.22417/dpss.2026.4.19.1.327 · OpenAlex와 Crossref 레코드로 이중 확인, DOI가 가리키는 DBpia 레코드는 자동 접근 차단 · 저자 한글 표기는 영문 서지에서 옮김 · 초록 확보, 본문 미열람 · 제3호에 보조 인용한 논문 · 연령 정의: 대구시 조례 기준, 초록에 미표기</div>
+      <div class="body">대구 청년정책네트워크(청정넷)는 청년이 정책을 제안하고 점검하는 참여기구다. 저자들은 참여자와 운영진을 면접해 '형성·활동·결과'의 틀로 정리했다. 초록에 따르면 <b>대구의 청년정책 거버넌스는 제도적으로 청년 참여의 확대를 목표로 했지만, 실제로는 형식적·절차적 참여에 머문 것으로 나타났다.</b> 참여자는 정책 결정에 영향을 주기 어려웠고, 운영은 탈정치화의 경향을 보였다. 저자들은 실질적 참여를 위한 구조 재편이 필요하다고 제안한다. 국내 청년참여기구 연구가 서울과 시흥 등 수도권 사례(제3호 정보영 외, 이단·기남훈)와 구성 요인에 집중해 온 데 비해, 이 연구는 비수도권 광역의 참여기구를 참여자의 경험에서 읽은 점이 다르다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;면접 대상이 참여자와 운영진이므로 참여하지 않은 청년의 시각은 없다. 형식적 참여라는 판단이 면접자의 기대와 제도의 목표 가운데 어느 쪽을 기준으로 한 것인지는 초록으로 알 수 없다. 탈정치화는 운영진의 선택일 수도 있고 광역 정치의 조건일 수도 있다. 참여기구가 영향력을 갖지 못한 것이 설계의 문제인지 집행 부서의 수용 문제인지도 본문을 보아야 한다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://doi.org/10.36700/kruma.2026.9.39.3.81">청년정책의 체감과 접근의 격차: 제주 청년의 정책 접근단계에 대한 순차로짓 분석</a></h3>
+      <div class="cite">이민주·박민진(2026), 『한국도시행정학보』 39(3), 81–106. 한국도시행정학회(KCI 등재). DOI 10.36700/kruma.2026.9.39.3.81 · OpenAlex와 Crossref 레코드로 이중 확인 · 저자 한글 표기는 영문 서지에서 옮김(제주연구원·수원시정연구원) · 초록 확보, 본문 미열람 · 연령 정의: 제주 청년사회경제실태조사 기준, 초록에 미표기</div>
+      <div class="body">정책에 참여하려면 먼저 그 정책을 알아야 한다. 저자들은 2025년 제주 청년사회경제실태조사로 다섯 개 청년정책의 접근을 '비인지', '인지했으나 미참여', '참여'의 세 단계로 나누고 순차 로짓으로 추정했다. <b>응답 청년의 60.9%가 정책을 제대로 알지 못하는 단계에 머물렀다.</b> 인지 단계에서는 남성과 저학력 청년의 비인지 확률이 높았고, 지역 커뮤니티 활동은 인지 확률을 높였다. 참여로의 전환은 대학 졸업 청년에게서 높았고, 서귀포시 청년은 제주시 청년보다 낮았다. 저자들은 지역별 전달체계를 손볼 필요가 있다고 본다. 국내 청년정책 체감 연구가 만족도나 인지도를 한 번에 묻는 데 비해, 이 연구는 접근을 단계로 나누어 격차가 어느 단계에서 생기는지를 가린 점이 다르다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;순차 로짓은 단계 사이의 선택이 독립적이라고 가정한다. 알고도 참여하지 않은 청년이 정책을 필요로 하지 않은 것인지 신청 절차에 막힌 것인지는 구분되지 않는다. 커뮤니티 활동과 인지의 관계는 역인과일 수 있다. 정책을 아는 청년이 커뮤니티에 더 나올 수 있다. 제주 한 지역의 횡단 자료이므로 다른 지역에 옮기려면 같은 설계의 반복이 필요하다. 그래도 청년의 날이 목표로 적은 '관심 제고'가 어느 단계를 겨냥해야 하는지는 이 결과가 말해 준다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국제</span>
+      <h3><a href="https://doi.org/10.1080/10841806.2026.2724171">Understanding youth participation in public policy: Insights from applying the CLEAR framework</a></h3>
+      <div class="cite">Fierloos, I. N., te Brinke, L. W., Visser, V. &amp; van Buuren, A.(2026), <i>Administrative Theory &amp; Praxis</i>, 온라인 2026. 8. 30., 1–20(권호 미배정). DOI 10.1080/10841806.2026.2724171 · OpenAlex와 Crossref 레코드로 이중 확인 · CC BY 공개논문이나 출판사 PDF 자동 접근 차단, 초록 확보 · 연령 정의: 초록에 없음(네덜란드 청년 단체와 로테르담시 사례)</div>
+      <div class="body">저자들은 참여 제도의 실패를 진단하는 CLEAR 틀이 청년 참여에도 맞는지를 물었다. 네덜란드에서 청년 단체 대표 16명과 로테르담시 공무원 19명, 모두 35명을 면접해 주제별로 코딩했다. <b>응답자의 경험은 다섯 차원, 곧 할 수 있다(Can do), 하고 싶다(Like to), 할 수 있게 되었다(Enabled to), 요청받았다(Asked to), 응답받았다(Responded to)에 모두 대응했고, 차원마다 다른 전략이 쓰이고 있었다.</b> 저자들은 두 원칙을 끌어낸다. 청년을 초기 단계부터 공동 결정자로 참여시킬 것, 그리고 맞춤형 접근을 택할 것이다. 저자들은 맞춤 전략을 함께 만드는 일이 의미 있는 참여를 낳는다고 적는다. 이 연구는 CLEAR를 청년에게 적용한 첫 질적 검증 가운데 하나다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;면접 대상은 단체 대표와 공무원이고 청년 당사자는 아니다. 다섯 차원에 경험이 모두 대응했다는 결과는 틀이 맞는다는 뜻일 수도, 틀이 넓어서 무엇이든 들어간다는 뜻일 수도 있다. 한 도시의 사례이므로 일반화는 어렵다. 그래도 '요청받았다'와 '응답받았다'를 나눈 점은 기념일을 읽는 데 쓸모가 있다. 청년의 날은 요청의 날이고, 응답은 그날에 없다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag re">다시 읽기</span>
+      <h3><a href="https://doi.org/10.1017/S1474746405002988">Diagnosing and Remedying the Failings of Official Participation Schemes: The CLEAR Framework</a></h3>
+      <div class="cite">Lowndes, V., Pratchett, L. &amp; Stoker, G.(2006), <i>Social Policy and Society</i> 5(2), 281–291. DOI 10.1017/S1474746405002988 · OpenAlex DOI 레코드(인용 260회)와 사우샘프턴대 ePrints 레코드로 이중 확인 · 초록 확보, 본문 미열람 · 청년을 다룬 연구가 아니며 공공 참여 제도 일반을 다룸</div>
+      <div class="body">저자들은 공식 참여 제도를 진단하는 도구를 제안한다. 사람들은 다섯 조건에서 참여한다. 주장할 자원이 있을 때, 자신이 속한 집단의 일원이라고 느낄 때, 참여를 가능하게 하는 시민 네트워크와 조직이 있을 때, 직접 의견을 요청받을 때, 그리고 제도가 자신의 영향력에 반응한다고 경험할 때다. <b>저자들은 참여의 부진이 시민의 무관심이 아니라 다섯 조건 가운데 어느 하나가 빠진 결과일 수 있다고 본다.</b> 진단이 달라지면 처방도 달라진다. 자원이 없으면 역량 지원이, 요청이 없으면 동원이, 응답이 없으면 환류 제도가 필요하다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;다섯 조건은 경험 연구의 결과가 아니라 저자들의 종합이다. 조건 사이의 순서나 가중치는 제시되지 않는다. 요청이 많아도 응답이 없으면 참여가 줄어드는지, 아니면 요청 자체가 소속감을 키우는지는 이 틀로 답할 수 없다. 청년의 날과 청년주간은 '요청받았다' 조건을 집중적으로 채우는 제도다. 나머지 네 조건을 누가 채우는지는 별도의 물음으로 남는다.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">02</span><span class="name">정책·제도 동향</span><span class="note">국제 3건 + 국내 2건</span></div>
+    <ul class="news">
+      <li><b>[국내] 2026 청년의 날 기념식(9. 19., 청와대 영빈관), 일곱 번째. 참석 150명 규모, 사전 팝업트럭 6개 권역 순회.</b> 국무조정실은 9월 4일 보도자료에서 기념식 참석 신청을 청년기본법상 청년(19~34세)에게 열고 9월 6일까지 받았다. 주제는 '청년으로부터'다. 팝업트럭은 9월 4일 광주 전남대를 시작으로 천안, 수원, 대구, 강릉, 서울역 광장을 돌며 정책 자유게시판, 오픈마이크 '청년이 말한다', 익명 고민 부스를 운영했다. 보도에 따르면 기념식에는 공개 모집 청년, 청년보좌역, 청년정책조정위원, 청년정책 유공 포상자 등 150명이 참석했다. 대통령은 기념사에서 "청년정책을 총괄 전담할 별도의 전담 조직을 만들어야 되지 않을까 그런 고민을 지금 하고 있다"고 말했다. 2024년 기념식은 KBS 공개홀에서 500명, 2025년은 청와대 녹지원에서 300명 규모였고, 2024년에는 여의도에 부스 110개의 청년정책 박람회가 함께 열렸다. 올해 기념식 당일의 국무조정실 보도자료는 찾지 못했다(보도 2건 교차). 청년정책 유공 포상은 7월 2일부터 17일까지 후보자 34건(개인 27명, 단체 7곳)의 공적을 공개 검증했다. 훈격별 결과는 공개 자료에 없다. <span class="src"><a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156780206">국무조정실 보도자료(9. 4.)</a> · <a href="https://www.korea.kr/briefing/speechView.do?newsId=132039072">대통령 기념사(9. 19.)</a> · <a href="https://www.opm.go.kr/opm/news/prize.do?mode=download&amp;articleNo=162690&amp;attachNo=154955">포상 후보자 공개검증</a> · <a href="https://www.etoday.co.kr/news/view/2627492">이투데이(9. 19.)</a> · <a href="https://www.opm.go.kr/opm/news/press-release.do?mode=download&amp;articleNo=157708&amp;attachNo=144434">2024년 보도자료</a></span></li>
+      <li><b>[국내] 4개 부처 2030 청년자문단 합동 정책교류 세미나(9. 14.). 19~34세 청년의 국민신문고 민원 41만여 건 분석을 공유.</b> 보건복지부, 국민권익위원회, 법무부, 성평등가족부의 청년자문단과 청년보좌역 약 60명이 청년의 날을 계기로 모였다. 청년보좌역들이 부처별 청년정책을 발표했고, 권익위는 2025년 7월부터 2026년 6월까지 19~34세 청년이 낸 민원 41만여 건을 병역, 취업, 자산형성, 주거, 출산·육아의 5개 분야로 나누어 설명했다. 자문단은 조별 토의로 정책제안서를 썼고, 재정경제부, 교육부, 국방부, 국가보훈부, 산업통상부의 청년보좌역 5명이 진행을 맡았다. 주관 부처는 제안서를 검토해 각 부처 정책에 반영할 계획이라고 밝혔다. 제안이 어떻게 검토되고 무엇이 반영되었는지를 돌려주는 절차는 보도자료에 없다. 보도자료 원문으로 확인했다. <span class="src"><a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156781636">보건복지부 보도자료(9. 15.)</a></span></li>
+      <li><b>[국제] 남아프리카공화국: 1976년 소웨토 봉기 50주년의 청년의 날(6. 16.). 대통령은 요하네스버그 FNB 경기장 기념식에서 청년 실업률 46%, 실업 청년 470만 명을 들었다.</b> 6월은 1994년 민주화 뒤 지정된 청년의 달이며, 2026년 주제는 'RESET@50: The Future Calls'다. 대통령은 "35세 미만 청년 3,700만 명"을 언급하며 SA Youth.mobi 등록 570만 명, 대통령 고용 자극책 수혜 250만 명 가운데 청년 82%, 국가청년봉사단 13만 명의 수치를 발표했다. 국가청년개발청(NYDA)이 청년의 달을 뒷받침한다. 기념일이 봉기의 기억과 고용 수치 보고를 한자리에 두는 설계다. 연설의 청년 연령 기준은 명시되지 않았다. <span class="src"><a href="https://www.gov.za/news/speeches/president-cyril-ramaphosa-youth-day-2026-16-jun-2026">대통령 연설(6. 16.)</a> · <a href="https://www.gov.za/YouthMonth2026">Youth Month 2026</a></span></li>
+      <li><b>[국제] 유엔 세계 청년의 날(8. 12.), 2026년 주제 'Different Contexts, Common Aspirations'. 최빈국·내륙개도국·군소도서국 청년에 초점.</b> 하위 주제는 국제 연대, 공통 과제(교육, 고용, 기후, 디지털 포용, 정신건강), 청년 혁신이다. 유엔은 15~24세를 청년으로 쓰며, 이 연령대는 약 12억~13억 명으로 전체 인구의 16%다. 2050년에는 청년의 69%가 저소득·중하위소득국에 살게 된다. 기념일의 공식 행사는 온라인 캠페인(#YouthDay)이고, 정책 협의는 4월 14~16일의 ECOSOC 청년 포럼이 맡는다. 날과 협의가 분리된 설계다. <span class="src"><a href="https://www.un.org/en/observances/youth-day">UN International Youth Day</a></span></li>
+      <li><b>[국제] 유럽연합: 격년의 유럽청년주간 2026(4. 24.~5. 1.), 주제 'Solidarity and Fairness'. 집행위원회와 유럽의회가 브뤼셀 의회 본회의장에서 1,000명 이상의 개막 행사를 열었다.</b> 개막은 집행위원장과 의회의장의 영상 메시지로 시작해 Micallef 위원과 노르웨이 적십자 청년의 대담으로 마쳤다. 유럽자원봉사 30주년 전시가 함께 열렸다. 주간은 회원국의 분산 행사로 이어지며, 상설 협의 통로는 유럽청년대화(제3호)가 맡는다. 참가국·행사 수와 청년 연령 정의는 공식 페이지에 없다. 유럽연합 청년전략의 청년 정의는 15~29세다. <span class="src"><a href="https://youth.europa.eu/week_en">European Youth Week 2026</a></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">03</span><span class="name">제도의 눈</span><span class="note">이번 호의 렌즈: 참여·대표성</span></div>
+    <div class="lens">
+      <div class="h">요청받는 날과 응답받는 날</div>
+      <h3>청년의 날은 '묻는' 제도이고, 묻고 난 뒤의 응답은 다른 제도에 맡겨져 있다</h3>
+      <p>참여·대표성의 관점에서 보면 청년의 날은 CLEAR 틀의 '요청받았다' 조건을 한 해에 하루 집중해서 채우는 제도다. 팝업트럭의 자유게시판과 오픈마이크, 기념식의 발언, 자문단 세미나의 제안서는 모두 묻는 장치다. 묻는 일은 늘었다. 2024년 박람회 110개 부스에서 2026년 여섯 도시의 트럭으로 장소가 바뀌었고, 자문단은 41만 건의 민원 분석을 받았다. 달라지지 않은 것은 응답의 통로다. 기념식에서 낸 제안이 어느 부처로 가서 무엇이 되었는지를 돌려주는 절차는 보도자료에 없다. 자문단 제안서의 반영도 "검토해 반영할 계획"으로 적혀 있다. 대구의 참여기구에서 저자들이 본 형식적 참여는 요청은 있으나 응답이 없는 상태를 말한다고 본다. 제주의 60.9%는 요청 이전의 문제를 보여 준다. 정책을 모르는 청년에게는 묻는 날이 와도 답할 거리가 없다. 로테르담 연구가 끌어낸 원칙, 곧 초기 단계부터 공동 결정자로 두라는 원칙은 기념일로는 채울 수 없는 조건이다. 남아프리카공화국은 기념일에 고용 수치를 보고하고, 유엔은 기념일과 협의 포럼을 넉 달 간격으로 분리했으며, 유럽연합은 주간과 청년대화를 따로 둔다. 한국의 제도적 공백은 청년의 날에 모은 의견이 청년정책조정위원회나 시행계획의 어느 단계로 들어가는지를 법령과 공개 자료가 적지 않는다는 점이라고 본다. 기념식 규모가 500명에서 150명으로 줄고 트럭이 늘어난 변화는 묻는 범위를 넓힌 선택일 수 있다. 그 선택이 응답의 범위도 넓혔는지는 다음 해 시행계획에서 확인할 수 있다.</p>
+      <p class="counter"><b>반대 해석</b> &nbsp;기념일에 응답까지 요구하는 것은 제도의 목적을 잘못 읽는 것일 수 있다. 청년기본법 제7조가 적은 목적은 관심 제고다. 응답은 청년정책조정위원회와 부처 책임관회의의 일이다. 요청 자체가 '하고 싶다' 조건, 곧 소속감을 키운다면 기념일은 그 몫을 하는 셈이다. 150명 기념식은 축소가 아니라 대통령과 직접 만나는 소수의 숙의로 볼 수도 있다. 대구와 제주의 결과는 각각 한 지역의 자료다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">04</span><span class="name">쟁점 노트</span><span class="note">기념일은 참여를 만드는가: 가시화론과 상징 대체론</span></div>
+    <div class="setup">가시화론은 청년의 날과 청년주간이 청년정책을 사회에 드러내고, 묻는 장치를 늘려 참여로 들어오는 문을 넓힌다고 본다. 상징 대체론은 기념일이 상시적 참여 제도를 대신하는 상징이 되어, 행사는 늘지만 응답의 통로는 그대로라고 본다. 두 입장은 기념식 규모가 줄고 팝업트럭이 늘어난 변화를 다르게 읽는다.</div>
+    <div class="two">
+      <div class="col a"><div class="ch">기념일은 참여의 문을 넓힌다</div>
+        <p class="pt"><b>근거</b>제주 청년의 60.9%가 정책을 모르는 단계에 있다(이민주·박민진 2026). 알리는 일이 참여의 첫 단계다. 팝업트럭은 여섯 도시에서 게시판과 오픈마이크로 의견을 모았다. 자문단 세미나는 41만 건의 민원 분석을 청년에게 돌려주었다. CLEAR의 '요청받았다' 조건은 동원이 참여를 만든다고 본다.</p>
+        <p class="pt"><b>사례</b>남아프리카공화국은 봉기 50주년 기념일에 고용 프로그램 수치를 보고한다. 유럽청년주간은 격년으로 1,000명 이상의 개막 행사를 연다.</p>
+        <p class="pt"><b>함의</b>성과는 청년주간 전후 온통청년 가입과 정책 인지율의 변화, 팝업트럭 의견의 건수와 부처 회신 건수, 기념식 참석 청년의 참여기구 가입 여부로 잰다.</p></div>
+      <div class="col b"><div class="ch">기념일은 상시 참여를 대신하는 상징이 된다</div>
+        <p class="pt"><b>근거</b>대구 참여기구는 제도 목표와 달리 형식적 참여에 머물렀다(강지원 외 2026). 기념식 제안과 자문단 제안서의 반영 결과를 돌려주는 절차는 공개 자료에 없다. CLEAR는 응답 없는 요청이 참여를 떨어뜨릴 수 있다고 본다(Lowndes 외 2006). 로테르담 연구는 초기 단계의 공동 결정을 원칙으로 꼽았다(Fierloos 외 2026).</p>
+        <p class="pt"><b>사례</b>유엔은 기념일과 ECOSOC 청년 포럼을 분리해 협의를 기념일 밖에 둔다. 유럽연합은 주간과 별도로 청년대화를 상설로 운영한다.</p>
+        <p class="pt"><b>함의</b>성과는 기념일에 모인 의견이 시행계획 과제로 들어간 건수, 청년참여기구 활동의 연중 분포, 참여기구 위원의 재참여율로 잰다.</p></div>
+    </div>
+    <div class="hyp"><div class="h">경쟁 가설: 기념식 150명과 팝업트럭 6곳은 무엇을 바꾸는가</div>
+      <p><b>H1 동원</b>기념일의 요청이 참여 인구를 늘린다<span class="pred">맞다면 → 2026년 청년주간 전후 온통청년 가입과 청년참여기구 지원자가 다른 달보다 늘고, 팝업트럭 의견이 2027년 시행계획 과제에 반영된 사례가 공개된다.</span></p>
+      <p><b>H2 상징</b>기념일은 인지를 높이지만 참여는 그대로다<span class="pred">맞다면 → 청년의 삶 실태조사에서 정책 인지율은 오르나 참여 경험 비율은 변하지 않고, 기념식 제안의 처리 결과는 공개되지 않는다.</span></p>
+      <p><b>H3 대체</b>행사가 상시 참여 제도의 정비를 대신한다<span class="pred">맞다면 → 청년주간 예산과 행사 수는 늘고, 청년정책조정위원회의 청년위원 발언·안건 제안 건수와 참여기구의 연중 회의 수는 늘지 않는다.</span></p></div>
+    <div class="close">세 가설은 2027년 중앙·광역 시행계획에 '청년의 날' 또는 '청년주간'에서 비롯한 과제가 있는지, 청년의 삶 실태조사 2026년 결과의 정책 인지와 참여 항목, 그리고 2027년 기념식과 팝업 행사의 규모로 가려볼 수 있다. 이 브리프는 대통령이 언급한 전담 조직 논의, 청년정책 유공 포상의 훈격별 결과, 자문단 제안서의 반영 공개 여부를 계속 추적한다.</div>
+  </section>
+
+  <footer>
+    <b>발행·편집</b> 오지은 (연세대 공공문제연구소 전문연구원 · 행정학 박사) &nbsp;·&nbsp; 매주 월요일 오전 9시 &nbsp;·&nbsp; 아카이브 <a href="https://oje81.github.io/youth/">oje81.github.io/youth</a><br>
+    다음 호 예고 · 청년 고용서비스의 전달체계: 고용센터, 대학일자리플러스센터, 청년센터는 어디서 만나는가, 집행·전달체계의 렌즈로<br>
+    제보·기고, 그리고 브리프를 함께 받으실 분(성함·소속·이메일) 추천은 편집인에게 회신해 주세요. 수신을 원치 않으시면 알려주시면 바로 제외하겠습니다.<br>
+    이 브리프는 Claude(Anthropic)와 함께 만듭니다. 무엇을 실을지와 어떻게 읽을지는 편집인이 정합니다.
+  </footer>
+</div>
+</body>
+</html>
