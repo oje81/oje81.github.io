@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글로벌 청년정책 브리프 제14호</title>
+<style>
+  :root{
+    --bg:#F7F4EE; --card:#FFFFFF; --ink:#1F1B16; --ink2:#5C554B; --ink3:#8A8276;
+    --accent:#B4482A; --label:#3D5A80; --rule:#D9D2C6; --tint:#F1EBE1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .sheet{max-width:820px;margin:0 auto;background:var(--card);border-left:1px solid var(--rule);border-right:1px solid var(--rule);padding:34px 44px 40px 44px;}
+
+  .eyebrow{font-size:10.5px;letter-spacing:2.2px;color:var(--accent);font-weight:700;}
+  .title{font-size:34px;line-height:1.15;font-weight:700;letter-spacing:-0.5px;margin-top:7px;}
+  .title small{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:var(--ink3);margin-top:4px;}
+  .rules{margin-top:13px;border-top:2px solid var(--accent);}
+  .rules div{border-top:1px solid var(--rule);margin-top:3px;}
+  .issueline{margin-top:9px;font-size:11.5px;color:var(--ink3);letter-spacing:0.4px;}
+  .blurb{margin-top:11px;font-size:12.5px;line-height:1.75;color:var(--ink2);max-width:62ch;}
+
+  .lead{margin-top:24px;padding:18px 20px;background:var(--tint);border:1px solid var(--rule);border-left:4px solid var(--accent);}
+  .lead .kicker{font-size:10.5px;letter-spacing:1.6px;color:var(--label);font-weight:700;}
+  .lead h2{margin:7px 0 0;font-size:21px;line-height:1.4;font-weight:700;letter-spacing:-0.3px;}
+  .lead p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--ink2);}
+
+  .stats{display:table;width:100%;margin-top:16px;border:1px solid var(--rule);border-collapse:collapse;}
+  .stats .cell{display:table-cell;width:33.33%;padding:12px 14px;border-right:1px solid var(--rule);vertical-align:top;background:var(--tint);}
+  .stats .cell:last-child{border-right:0}
+  .stats .n{font-size:19px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;letter-spacing:-0.5px;}
+  .stats .c{font-size:10.5px;line-height:1.5;color:var(--ink2);padding-top:3px;}
+
+  section{margin-top:26px;}
+  .shead{border-top:1px solid var(--ink);padding-top:8px;}
+  .shead .num{font-size:10.5px;font-weight:700;color:var(--accent);font-family:Consolas,Monaco,'DejaVu Sans Mono',monospace;}
+  .shead .name{font-size:15.5px;font-weight:700;padding-left:7px;letter-spacing:-0.2px;}
+  .shead .note{font-size:10.5px;color:var(--ink3);padding-left:8px;}
+
+  .item{margin-top:14px;padding-top:2px;}
+  .item + .item{margin-top:15px;}
+  .tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:1.2px;color:var(--accent);border:1px solid var(--accent);padding:1px 5px;vertical-align:2px;}
+  .tag.re{color:var(--label);border-color:var(--label);}
+  .item h3{margin:6px 0 0;font-size:14px;line-height:1.5;font-weight:700;letter-spacing:-0.2px;}
+  .item h3 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);}
+  .cite{margin-top:4px;font-size:11px;line-height:1.6;color:var(--ink3);}
+  .body{margin-top:6px;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .check{margin-top:6px;padding-left:11px;border-left:2px solid var(--rule);font-size:11.5px;line-height:1.7;color:var(--ink2);}
+  .check b{color:var(--label);font-size:10.5px;letter-spacing:0.8px;}
+
+  ul.news{margin:12px 0 0;padding:0;list-style:none;}
+  ul.news li{padding:0 0 0 13px;position:relative;font-size:12.5px;line-height:1.78;margin-top:11px;}
+  ul.news li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:var(--accent);}
+  ul.news li b{font-weight:700;}
+  ul.news li .src{font-size:10.5px;color:var(--ink3);}
+  ul.news li .src a{color:var(--ink3);}
+
+  .lens{margin-top:13px;padding:15px 18px;background:var(--tint);border:1px solid var(--rule);}
+  .lens .h{font-size:10.5px;letter-spacing:1.2px;color:var(--label);font-weight:700;}
+  .lens h3{margin:5px 0 0;font-size:15px;line-height:1.45;font-weight:700;}
+  .lens p{margin:8px 0 0;font-size:12.5px;line-height:1.78;color:var(--ink);}
+  .lens p.counter{padding-left:11px;border-left:2px solid var(--accent);color:var(--ink2);font-size:11.5px;line-height:1.7;}
+  .lens p.counter b{color:var(--accent);font-size:10.5px;letter-spacing:0.8px;}
+
+  .setup{margin-top:13px;font-size:12.5px;line-height:1.78;}
+  .two{display:table;width:100%;margin-top:13px;border-collapse:collapse;}
+  .two .col{display:table-cell;width:50%;vertical-align:top;padding:13px 15px;border:1px solid var(--rule);}
+  .two .col:first-child{border-right:0;}
+  .two .ch{font-size:12px;font-weight:700;margin-bottom:7px;}
+  .two .a .ch{color:var(--accent);}
+  .two .b .ch{color:var(--label);}
+  .two p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .two p:last-child{margin-bottom:0}
+  .pt b{display:inline-block;margin-right:7px;font-size:11px;padding:0 5px;border:1px solid currentColor;vertical-align:1px}
+  .a .pt b{color:var(--accent)}.b .pt b{color:var(--label)}
+  .hyp{margin-top:13px;padding:13px 15px;border:1px solid var(--ink);}
+  .hyp .h{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:7px;}
+  .hyp p{margin:0 0 9px;font-size:12.5px;line-height:1.75;color:var(--ink);}
+  .hyp p:last-child{margin-bottom:0}
+  .hyp b{color:var(--ink);margin-right:7px;}
+  .pred{display:block;margin-top:2px;color:var(--accent)}
+  .close{margin-top:12px;font-size:12.5px;line-height:1.78;}
+
+  footer{margin-top:24px;border-top:1px solid var(--ink);padding-top:12px;font-size:11px;line-height:1.75;color:var(--ink3);}
+  footer b{color:var(--ink2);}
+  a{color:var(--accent);}
+
+  @media print{
+    @page{size:A4;margin:13mm;}
+    body{background:#fff;font-size:8.7pt;}
+    .sheet{max-width:none;border:0;padding:0;}
+    .two,.hyp,.lead,.lens{break-inside:avoid;} .item,section{break-inside:auto;} .shead{break-after:avoid;}
+    a{text-decoration:none;}
+    .title{font-size:21pt;margin-top:4px;}
+    .title small{font-size:8.5pt;}
+    .eyebrow{font-size:7pt;}
+    .issueline{font-size:7.6pt;margin-top:6px;}
+    .blurb{font-size:8.2pt;line-height:1.6;margin-top:7px;}
+    .rules{margin-top:9px;}
+    .lead{margin-top:11px;padding:10px 12px;}
+    .lead h2{font-size:14.5pt;}
+    .lead p{font-size:8.5pt;line-height:1.6;margin-top:5px;}
+    .stats{margin-top:10px;}
+    .stats .cell{padding:8px 10px;}
+    .stats .n{font-size:12.5pt;}
+    .stats .c{font-size:7pt;line-height:1.4;}
+    section{margin-top:12px;}
+    .shead .num{font-size:7pt;}
+    .shead .name{font-size:11pt;}
+    .shead .note{font-size:7pt;}
+    .item{margin-top:8px;}
+    .item + .item{margin-top:8px;}
+    .tag{font-size:6.4pt;padding:0 4px;}
+    .item h3{font-size:9.4pt;line-height:1.4;margin-top:4px;}
+    .cite{font-size:7.2pt;line-height:1.45;margin-top:2px;}
+    .body{font-size:8.3pt;line-height:1.5;margin-top:3px;}
+    .check{font-size:7.6pt;line-height:1.46;margin-top:3px;padding-left:8px;}
+    .check b{font-size:7pt;}
+    ul.news{margin-top:8px;}
+    ul.news li{font-size:8.3pt;line-height:1.5;margin-top:6px;}
+    ul.news li .src{font-size:7pt;}
+    .lens{margin-top:8px;padding:9px 11px;}
+    .lens .h{font-size:7pt;}
+    .lens h3{font-size:10pt;}
+    .lens p{font-size:8.3pt;line-height:1.5;margin-top:5px;}
+    .lens p.counter{font-size:7.6pt;line-height:1.46;}
+    .setup{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    .two{margin-top:8px;}
+    .two .col{padding:9px 11px;}
+    .two .ch,.hyp .h{font-size:7.4pt;margin-bottom:5px;}
+    .two p,.hyp p{font-size:7.7pt;line-height:1.48;margin-bottom:3px;color:var(--ink2);}
+    .pt b{font-size:6.6pt;padding:0 3px;margin-right:4px;}
+    .hyp{margin-top:8px;padding:9px 11px;}
+    .hyp b{font-size:7.5pt;margin-right:4px;}
+    .pred{display:inline;margin-left:4px;}
+    .close{font-size:8.3pt;line-height:1.5;margin-top:7px;}
+    footer{margin-top:11px;padding-top:7px;font-size:7.1pt;line-height:1.55;}
+  }
+  @media (max-width:640px){
+    .sheet{padding:24px 18px 30px;}
+    .title{font-size:27px}
+    .stats,.stats .cell,.two,.two .col{display:block;width:100%;}
+    .stats .cell{border-right:0;border-bottom:1px solid var(--rule);}
+    .two .col:first-child{border-right:1px solid var(--rule);border-bottom:0;}
+    .two .col.b{margin-top:12px;border-top:1px solid var(--rule);}
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}}
+  :root[data-theme="dark"]{--bg:#171310;--card:#1F1A16;--ink:#EFE8DF;--ink2:#C4B9AB;--ink3:#948A7C;--accent:#E07A57;--label:#8FB0D6;--rule:#3A322B;--tint:#28211C}
+  :root:not([data-theme="light"]) body{background:var(--bg);}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="eyebrow">글로벌 청년정책 브리프 · 매주 발행 · 제도와 거버넌스의 눈으로 읽는 청년정책</div>
+  <div class="title">글로벌 청년정책 브리프<small>Global Youth Policy Brief</small></div>
+  <div class="rules"><div></div></div>
+  <div class="issueline">제14호 &nbsp;·&nbsp; 2026. 12. 21. &nbsp;·&nbsp; 연구 4편 · 정책 5건 · 제도의 눈 1편 · 쟁점 1건</div>
+  <div class="blurb">국제기구와 주요국의 청년정책 동향을 한국 청년정책과 나란히 놓고, 행정학의 관점(제도, 거버넌스, 성과관리, 참여)에서 읽습니다. 같은 물음을 붙들고 있는 분을 찾습니다.</div>
+
+  <div class="lead">
+    <div class="kicker">이번 호의 쟁점</div>
+    <h2>청년 고용서비스의 전달체계: 고용센터, 대학일자리플러스센터, 청년센터는 어디서 만나는가</h2>
+    <p>고용노동부는 12월 3일 2027년부터 네 개 청년 고용 프로그램을 대학일자리플러스센터 하나로 합친다고 밝혔습니다. 재학생과 졸업생, 대학에 다니지 않는 지역 청년까지 한 센터가 맡고, 12개 대학이 권역 거점이 됩니다. 12월 17일에는 2027년 1월부터 구직촉진수당을 월 65만 원으로 올리고, 국민취업지원제도에서 청년 첫취업지원제도를 떼어 새로 둔다고 발표했습니다. 영국은 10월 1일 고용센터(Jobcentre Plus)와 국가진로서비스를 하나의 기관으로 합쳤고, 독일은 4월 법 개정으로 고용청, 잡센터, 청소년청이 함께 운영하는 청년직업기관에 법적 근거를 주었습니다. 청년에게 일자리로 가는 문은 고용센터, 대학, 청년센터의 셋입니다. 이번 호는 세 문이 어디서 만나고 어디서 끊어지는지를 집행·전달체계의 관점에서 읽습니다. 대학일자리플러스센터의 효과를 청년패널로 추정한 연구, 고용보험 상실 청년의 재취업에 고용서비스가 미친 영향을 행정자료로 추정한 연구, 이탈리아·폴란드·루마니아 청년이 구직에서 공공고용서비스를 얼마나 쓰는지를 본 비교 연구, 일선 고용서비스의 거버넌스 모형을 네 나라에서 측정한 고전을 붙입니다.</p>
+  </div>
+
+  <div class="stats">
+    <div class="cell"><div class="n">4 → 1 · 약 100개교</div><div class="c">2027년부터 대학일자리플러스센터, 재학생 맞춤형 고용서비스, 졸업생 특화 프로그램, 일자리 첫걸음 보장센터를 하나로 통합. 신규 약 20개교와 전환 약 80개교를 선정하고 12개교를 권역 거점으로 지정. 2026년 현재 운영 대학은 122개교<br>(고용노동부 보도자료 2026. 12. 3. · 9. 29. · 연령 정의는 보도자료에 없음)</div></div>
+    <div class="cell"><div class="n">3,793억 원 · 16만 명</div><div class="c">2027년 신설되는 청년 첫취업지원제도의 예산과 지원 인원. 취업 경험이 없어도 월 65만 원의 구직촉진수당(최대 6개월)과 전문기관의 취업지원 서비스를 받는다. 국민취업지원제도에서 분리<br>(고용노동부 2027년 예산안 2026. 9. 4. · 고용정책심의회 12. 17. · 대상 연령 15~34세는 보도에 따름, 보도자료에는 없음)</div></div>
+    <div class="cell"><div class="n">35.6만 명 · −6.0만 명</div><div class="c">2026년 11월 청년 '쉬었음' 인구와 전년 동월 대비 증감. 10개월 연속 감소. 같은 달 청년 고용률은 43.2%로 1.1%p 하락<br>(통계청 경제활동인구조사 15~29세 · 고용노동부 참고자료 12. 16. · 청년고용촉진특별법 15~34세 고용률은 55.7%)</div></div>
+  </div>
+
+  <section>
+    <div class="shead"><span class="num">01</span><span class="name">연구 동향</span><span class="note">최신 3편(국내 2 + 국제 1) + 다시 읽기 1편</span></div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://doi.org/10.35273/jec.2025.15.4.002">대학생의 진로지도 참여에 미치는 효과: 대학일자리플러스센터 사업을 중심으로</a></h3>
+      <div class="cite">천영민·김호원·현우영(2025), 『취업진로연구』 15(4), 21–37. 한국취업진로학회(KCI 등재). DOI 10.35273/jec.2025.15.4.002 · OpenAlex DOI 레코드와 earticle 서지로 이중 확인, 저자 세 사람 모두 한국고용정보원 소속 · RISS는 이번 실행에서 자동 접근이 차단되어 확인하지 못함 · 초록 확보, 본문 미열람 · 연령 정의: 청년패널 2021의 19~28세 대학 재학생</div>
+      <div class="body">대학일자리플러스센터는 고용노동부가 대학에 두는 청년 고용서비스 창구다. 저자들은 청년패널 2021의 19~28세 대학 재학생 6,079명을 센터 참여 대학과 비참여 대학으로 나누어 진로지도 경험 여부를 로지스틱 회귀로 추정했다. <b>참여 대학 재학생은 비참여 대학 재학생보다 진로지도를 경험할 가능성이 24.8%p 높은 것으로 나타났다.</b> 경험 여부에는 학년, 부모와의 동거, 경제적 지원 수혜, 진로발달 수준, 구직동기 수준이 함께 작용했다. 저자들은 참여 여부를 넘어 운영 역량과 서비스 품질을 평가할 것, 저학년 단계의 진로설계, 비수도권과 취약계층 맞춤 지원, 졸업생 추적조사를 제안한다. 국내 대학일자리센터 연구가 만족도 조사와 운영 모델 제안에 머물러 온 데 비해, 이 연구는 전국 패널로 참여 대학과 비참여 대학을 비교한 점이 다르다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;비교 단위가 학생이 아니라 대학이므로 센터를 유치한 대학이 애초에 진로지도에 적극적인 대학일 수 있다. 선정 과정이 공모라는 점이 이 선택편향을 키운다. 종속변수는 진로지도 '경험'이지 취업 성과가 아니다. 경험이 24.8%p 높아도 그 뒤의 취업이 달라졌는지는 이 설계로 알 수 없다. 2027년 통합으로 센터가 졸업생과 지역 청년까지 맡게 되면, 이 연구의 비교집단인 비참여 대학 재학생과 대학 밖 청년에게 같은 효과가 나타날지는 별도의 물음으로 남는다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국내</span>
+      <h3><a href="https://doi.org/10.17964/rses.2025.38.2.1">청년층 재고용에 공공고용서비스 정책이 미치는 영향</a></h3>
+      <div class="cite">박진희·이시균(2025), 『사회경제평론』 38(2)(통권 77호), 1–31. 한국사회경제학회(KCI 등재). DOI 10.17964/rses.2025.38.2.1 · OpenAlex DOI 레코드와 earticle 검색 결과로 이중 확인, 교보스콜라 레코드는 이시균 단독으로 표기해 저자 수는 원문 재확인 대상 · DOI가 가리키는 KCI 페이지와 RISS는 자동 접근 차단 · 초록 확보, 본문 미열람 · 연령 정의: 29세 이하 고용보험 피보험자격 상실자</div>
+      <div class="body">저자들은 한국고용정보원의 연구용 고용노동행정DB로 29세 이하 고용보험 피보험자격 상실자의 재고용을 추정했다. 성향점수매칭으로 비슷한 조건의 비참여자와 견주었다. <b>직업훈련, 국민취업지원제도, 취업성공패키지 참여자는 재고용 가능성이 뚜렷이 높았다. 다만 취업알선서비스는 재고용에 부(−)의 영향을 미치는 것으로 나타났다.</b> 저자들은 취업알선이 청년층에 비효율적으로 제공되고 있다고 보고, 청년 취업지원서비스의 내용을 바꿀 필요가 있다고 적는다. 국내 고용서비스 효과 연구가 국민취업지원제도나 취업성공패키지의 참여 효과를 하나씩 추정해 온 데 비해, 이 연구는 고용센터가 제공하는 서비스의 종류별로 청년의 재고용 효과를 한 자료에서 나란히 추정한 점이 다르다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;취업알선의 부(−)의 효과는 알선이 해롭다는 뜻일 수도, 알선을 받은 청년이 관측되지 않는 특성에서 더 불리했다는 뜻일 수도 있다. 성향점수매칭은 관측 변수만 통제한다. 재고용의 정의가 고용보험 재취득이라면 보험 밖의 일자리는 빠진다. 분석 대상이 고용보험 상실자이므로 첫 일자리를 찾는 청년, 곧 2027년 청년 첫취업지원제도의 대상은 이 자료에 없다. 그래도 고용센터의 어느 서비스가 청년에게 닿고 어느 서비스가 닿지 않는지를 보여 준다는 점에서 전달체계 논의의 출발점이 된다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag">국제</span>
+      <h3><a href="https://doi.org/10.1080/13676261.2024.2447857">The role of public employment services in young people's job search: a comparative study of Italy, Poland, and Romania</a></h3>
+      <div class="cite">Neagu, G., Pizzolante, F., Rocca, A. &amp; Smoter, M.(2025), <i>Journal of Youth Studies</i> 29(3), 404–420. DOI 10.1080/13676261.2024.2447857 · OpenAlex와 Semantic Scholar DOI 레코드로 이중 확인 · 구독 논문, 초록 확보, 본문 미열람 · 연령 정의: 유럽 노동력조사의 청년 구직자, 초록에 연령 범위 미표기</div>
+      <div class="body">저자들은 공공고용서비스가 청년의 구직 수단 가운데 어디쯤에 있는지를 물었다. 2015~2020년 유럽 노동력조사로 이탈리아, 폴란드, 루마니아의 청년 구직자와 구직 방법을 분석했다. 세 나라는 공공고용서비스 의존도가 낮은 나라다. <b>청년 구직자는 동질적이지 않았고, 공공고용서비스는 청년의 구직 과정에서 제한된 역할만 하는 것으로 나타났다.</b> 저자들은 가장 취약한 청년에게 닿는 능력을 따로 평가할 필요가 있다고 보고, 집단별로 다른 접근을 제안한다. 유럽 청년보장이 공공고용서비스를 등록 창구로 삼는다는 점에서, 청년이 그 창구를 쓰지 않는다는 결과는 제도 설계의 전제에 대한 물음이 된다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;노동력조사는 구직 방법을 응답자의 보고로 재므로 공공고용서비스를 거쳐 얻은 정보로 민간 경로에 지원한 경우는 잡히지 않는다. 의존도가 낮은 세 나라를 골랐으므로 결과를 유럽 전체로 넓히기 어렵다. 공공고용서비스의 역할이 작은 것이 서비스의 질 때문인지 노동시장의 비공식성 때문인지는 이 자료로 가리기 어렵다. 한국에서 청년의 구직 경로 가운데 고용센터가 차지하는 몫을 같은 방식으로 재면 비교가 가능하다.</div>
+    </div>
+
+    <div class="item">
+      <span class="tag re">다시 읽기</span>
+      <h3><a href="https://doi.org/10.1111/1540-6210.00274">Bureaucracy, Network, or Enterprise? Comparing Models of Governance in Australia, Britain, the Netherlands, and New Zealand</a></h3>
+      <div class="cite">Considine, M. &amp; Lewis, J. M.(2003), <i>Public Administration Review</i> 63(2), 131–140. DOI 10.1111/1540-6210.00274 · OpenAlex DOI 레코드(인용 420회)와 Semantic Scholar 레코드(인용 301회)로 이중 확인 · 초록 확보, 본문 미열람 · 조사 대상이 네 나라의 고용서비스 일선 직원이라는 점은 본문 재확인 대상</div>
+      <div class="body">저자들은 공공서비스 일선이 어떤 거버넌스 모형으로 움직이는지를 네 나라의 일선 직원 설문으로 측정했다. 절차 중심의 전통적 관료제 모형에 기업형, 시장형, 네트워크형의 세 대안을 두고, 직원들의 업무 지향이 어느 모형에 가까운지를 보았다. <b>저자들은 기업형과 시장형이 섞인 '기업 거버넌스'와 네트워크형이 일선 업무를 조직하는 뚜렷한 모형이 되었다고 밝힌다.</b> 공공고용서비스는 이 시기 네 나라에서 민간 위탁과 성과 계약으로 가장 크게 바뀐 분야였다. 전달체계를 조직도가 아니라 일선 직원의 행동 규범으로 읽는 방법을 보여 준 연구다.</div>
+      <div class="check"><b>짚어볼 점</b> &nbsp;설문으로 잰 업무 지향이 실제 행동과 같은지는 별도의 검증이 필요하다. 네 모형은 서로 배타적이지 않아서 한 직원이 두 모형에 걸칠 수 있다. 네 나라 모두 영어권이거나 개혁을 앞서 받아들인 나라여서 다른 제도 환경으로 옮기려면 주의가 필요하다. 한국의 대학일자리플러스센터는 대학이 위탁 운영하고 고용센터는 직영이며 청년센터는 지자체 위탁이다. 세 창구의 일선이 각각 어느 모형으로 움직이는지는 조사된 적이 없다.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">02</span><span class="name">정책·제도 동향</span><span class="note">국제 3건 + 국내 2건</span></div>
+    <ul class="news">
+      <li><b>[국내] 2027년 대학일자리플러스센터, 네 개 프로그램을 하나로 통합. 재학생·졸업생·지역 청년을 한 센터가 맡고 12개교를 권역 거점으로 지정(12. 3.).</b> 고용노동부는 따로 운영하던 대학일자리플러스센터, 대학 재학생 맞춤형 고용서비스, 졸업생 특화 프로그램, 일자리 첫걸음 보장센터를 2027년부터 하나로 합친다고 밝혔다. 신규 약 20개교와 유형 전환 약 80개교를 12월 24일까지 모집하고, 기존 센터 가운데 12개교를 권역 중심 특화 프로그램 운영대학으로 지정해 지역 청년 고용서비스의 거점으로 삼는다. 9월 29일 자료에 따르면 센터는 2015년 출범해 2026년 현재 122개 대학에서 운영되고, 재학생 맞춤형 서비스는 64개 대학, 졸업생 특화 프로그램은 119개 대학, 2026년 신설된 일자리 첫걸음 보장센터는 10개 대학에서 운영된다. 첫걸음 보장센터는 장기 미취업 니트 청년과 구직 단념자를 대상으로 한다. 청년고용정책관은 모든 청년을 아우르는 청년 취업지원 허브를 목표로 든다고 말했다. 대학 밖 청년이 대학 안의 센터에 어떻게 닿는지, 지역 청년센터와 고용센터와의 의뢰 규칙이 무엇인지는 보도자료에 없다. 예산과 대상 연령도 적혀 있지 않다. <span class="src"><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20349">고용노동부 보도자료(12. 3.)</a> · <a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20016">고용노동부 보도자료(9. 29.)</a></span></li>
+      <li><b>[국내] 구직촉진수당 월 60만 원에서 65만 원으로(2027. 1.). 국민취업지원제도에서 청년 첫취업지원제도를 분리 신설.</b> 고용노동부는 12월 14일부터 17일까지 서면으로 연 2026년 제8차 고용정책심의회에서 구직촉진수당 인상안을 의결했다고 밝혔다. 수당은 2021년 제도 도입 때 생계급여 수준을 고려해 월 50만 원으로 정해진 뒤 올해 60만 원으로 올랐고, 2027년 1월부터 65만 원이 된다. 기존 참여자도 남은 기간에 인상된 금액을 받는다. 보도자료는 2027년부터 국민취업지원제도에서 분리되어 신설되는 청년 첫취업지원제도의 수당 대상자에게도 같은 금액을 적용한다고 적었다. 9월 4일 예산안 보도자료에 따르면 이 제도(K-유스개런티)는 예산 3,793억 원에 16만 명 규모이고, 취업 경험이 없어도 수당과 함께 진로탐색, 일경험·훈련 연계, 모의면접 같은 전문기관의 취업지원 서비스를 받는다. 대상 연령 15~34세는 보도에만 있고 두 보도자료에는 없다. 어느 기관이 '전문기관'인지, 고용센터와 대학일자리플러스센터 가운데 어디가 이 제도의 창구가 되는지도 공개 자료에 없다. 국회예산정책처가 형식적 구직활동을 우려했다는 보도가 있으나 원문은 열람하지 못했다. <span class="src"><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20433">고용노동부 보도자료(12. 17.)</a> · <a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19885">2027년 예산안 보도자료(9. 4.)</a> · <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20426">11월 고용동향 참고자료(12. 16.)</a></span></li>
+      <li><b>[국제] 영국: 고용센터(Jobcentre Plus)와 국가진로서비스를 10월 1일 합쳐 '일자리·진로 서비스'로. 진로상담사 약 500명이 노동연금부로 옮겼다.</b> 노동연금부는 7월 2일 정책문서에서 잉글랜드의 국가진로서비스 계약 소관을 4월 교육부에서 넘겨받고 10월 1일 두 조직을 합친다고 밝혔다. 10월 6일 보도자료는 자격을 갖춘 진로상담사 약 500명이 노동연금부에 합류했고, 급여 수급 여부와 관계없이 누구나 온라인, 전화, 대면으로 진로상담을 받을 수 있다고 적었다. 니트 청년과 학교 밖 18세 미만에게는 심층 상담을 제공한다. 같은 문서에 따르면 보편적 신용(Universal Credit)을 받는 16~24세의 '청년보장 여정'은 4월 81개 고용센터에서 시작해 6월 말 전국으로 넓혔다. 13주째에도 일하거나 배우지 않으면 관문 면담을 열고 4주간 집중 지원한다. 청년 허브는 360개 이상 지역으로 늘린다. 스코틀랜드와 웨일스의 진로서비스는 분권 체제대로 남는다. 고용 상담과 진로 상담을 한 기관에 두는 통합이며, 담당 장관은 분절된 서비스를 잇는 것이라고 설명했다. <span class="src"><a href="https://www.gov.uk/government/publications/get-britain-working-an-update-on-the-jobs-and-careers-service/get-britain-working-an-update-on-the-jobs-and-careers-service">DWP 정책문서(7. 2., 12. 3. 갱신)</a> · <a href="https://www.gov.uk/government/news/free-careers-support-now-available-through-jobcentres">DWP 보도자료(10. 6.)</a></span></li>
+      <li><b>[국제] 독일: 사회법전 개정으로 청년직업기관(Jugendberufsagentur)에 법적 근거. 고용청, 잡센터, 청소년청의 세 기관이 함께 운영하며, 협력체가 있는 지역은 368곳.</b> 2026년 4월 22일 공포된 사회법전 제2권 제13차 개정으로 제3권에 제10조가 신설되었다. 청년직업기관은 적어도 사회법전 제2권(기초보장), 제3권(고용촉진), 제8권(아동청소년지원)의 세 담당 기관이 협력해야 하고, 고용청은 설립과 운영을 위해 노력하며 다른 기관이 동의하면 조정 역할을 맡을 수 있다. 연방고용청은 6월 10일 지침에서 협력체가 이미 있는 지역을 368곳으로 적었다. 7월 1일부터 연방고용청은 기관 사이의 사례 관리를 위한 전산 체계 YouConnect를 참여 기관에 무상으로 제공한다. 공동 사례 관리에는 청년 본인의 동의가 필요하다. 연방노동사회부는 2019년 말 연방직업교육연구소 안에 청년직업기관 지원센터를 두고 있다. 한 지붕 아래 세 법률의 기관을 모으는 방식이며, 전국의 기관 수와 청년 연령 정의는 두 자료에 없다. <span class="src"><a href="https://bmas.de/DE/Arbeit/Aus-und-Weiterbildung/Berufliche-Ausbildung/Jugendberufsagenturen/jugendberufsagenturen.html">연방노동사회부 안내</a> · <a href="https://www.arbeitsagentur.de/datei/weisung-202606007_ba056963.pdf">연방고용청 지침 202606007(6. 10.)</a></span></li>
+      <li><b>[국제] 유럽회계감사원 특별보고서 15/2026 「청년 고용에 대한 결속정책 지원」. 2014년 이후 약 250억 유로가 계획되었으나 지속적 통합의 정의와 조치별 참여자 기록이 없다.</b> 감사원은 독일, 스페인, 이탈리아의 운영 프로그램 10개와 사례 90건을 점검해 4월 22일 보고서를 채택했다. 고용 장려금은 업종이나 훈련과 연계되지 않아 사중손실 위험이 크고, 이탈리아의 한 제도에서는 계약의 약 4분의 1이 자진 퇴사로 끝났다. 이탈리아 취업 코칭 참여자 804,868명 가운데 66.4%가 2022년 말 취업 상태였다. 스페인에서는 장려금을 받은 뒤 청년보장에 소급 등록된 사례가 있었다. 집행위원회는 조치별 예산과 참여자를 기록하지 않았고, ESF+에는 6개월을 넘는 공통 결과지표가 없다. 보고서는 2025년 청년 실업률 11.6%(15~29세, 470만 명)와 2024년 니트 비율 11.1%(15~29세, 2030년 목표 9%)를 들었다. 권고는 추적 지표 활용, 장려금의 훈련 연계, 비경제활동 청년에 대한 접근 평가다. <span class="src"><a href="https://www.eca.europa.eu/ECAPublications/SR-2026-15/SR-2026-15_EN.pdf">ECA 특별보고서 15/2026(PDF)</a></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">03</span><span class="name">제도의 눈</span><span class="note">이번 호의 렌즈: 집행·전달체계</span></div>
+    <div class="lens">
+      <div class="h">세 개의 문과 하나의 통로</div>
+      <h3>한국은 문을 늘리고 영국과 독일은 문을 합친다. 어느 쪽이든 문 사이의 의뢰 규칙이 전달체계를 결정한다</h3>
+      <p>집행·전달체계의 관점에서 보면 청년 고용서비스의 창구는 세 곳이다. 고용노동부 직영의 고용센터, 대학이 위탁 운영하는 대학일자리플러스센터, 지자체가 위탁하는 청년센터다. 2027년의 변화는 이 가운데 대학 창구를 키우는 선택이다. 네 개 프로그램을 합친 센터가 재학생과 졸업생과 지역 청년을 모두 맡고, 12개 거점이 권역을 담당한다. 같은 해 신설되는 청년 첫취업지원제도는 수당과 서비스를 함께 주되, 그 창구가 고용센터인지 대학인지는 공개 자료에 없다. 박진희·이시균(2025)은 고용센터의 서비스 가운데 훈련과 국민취업지원제도는 청년의 재고용을 높였고 취업알선은 그렇지 않았다고 본다. 천영민 외(2025)는 대학 창구가 재학생의 진로지도 경험을 24.8%p 높였다고 본다. 대학 창구가 닿는 청년과 고용센터가 닿는 청년이 다르다는 뜻일 수 있다. 영국은 고용 상담과 진로 상담을 한 기관으로 합쳤고, 독일은 세 법률의 기관을 한 지붕 아래 두고 전산 체계로 사례를 공유한다. 두 나라는 기관을 합친다. 한국은 기관을 합치지 않고 대학 창구의 대상을 넓힌다. 그러면 대학 밖 청년이 대학 안의 창구로 오는 경로와 세 창구 사이에서 청년을 넘기는 규칙이 전달체계의 핵심이 된다. 이번 호의 제도적 공백은 9호와 같다. 세 창구 사이의 의뢰 규칙과 공유 자료가 어느 법령과 지침에도 적혀 있지 않다. 독일이 청년 본인의 동의를 전제로 공동 사례 관리의 전산 근거를 법에 둔 것과 견주면 차이가 뚜렷하다.</p>
+      <p class="counter"><b>반대 해석</b> &nbsp;기관을 합치는 것이 늘 나은 것은 아니다. Askim 외(2011, 9호)가 보였듯 원스톱 창구에서도 전문화와 조정의 상충은 남는다. 대학은 재학생에게 가장 가까운 장소이므로 대학 창구를 키우는 선택은 접근성에서 합리적일 수 있다. 12개 거점에 유관기관 협업을 맡긴 설계는 의뢰 규칙을 권역 단위의 실무에 맡기는 방식일 수 있다. 박진희·이시균의 취업알선 결과는 선택편향일 수 있고, 천영민 외의 결과는 취업 성과가 아니다.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead"><span class="num">04</span><span class="name">쟁점 노트</span><span class="note">청년 취업지원 허브는 대학인가 고용센터인가: 대학 기반 전달과 기관 통합</span></div>
+    <div class="setup">대학 허브론은 청년이 가장 오래 머무는 곳이 대학이므로 대학 창구를 졸업생과 지역 청년까지 넓히면 접근성과 연속성이 높아진다고 본다. 기관 통합론은 창구를 늘리면 분절도 늘어나므로 영국과 독일처럼 기관 자체를 합치거나 법으로 묶어야 한다고 본다.</div>
+    <div class="two">
+      <div class="col a"><div class="ch">대학을 허브로 삼는 것이 맞다</div>
+        <p class="pt"><b>근거</b>대학 창구는 재학생의 진로지도 경험을 24.8%p 높였다(천영민 외 2025). 청년은 공공고용서비스를 구직 수단으로 잘 쓰지 않는다(Neagu 외 2025). 고용센터의 취업알선은 청년 재고용에 부(−)의 효과를 보였다(박진희·이시균 2025). 청년이 이미 있는 곳에 창구를 두는 것이 접근성의 원칙이다.</p>
+        <p class="pt"><b>사례</b>2026년 122개 대학의 센터에 졸업생 특화 프로그램 119개 대학, 첫걸음 보장센터 10개 대학이 붙어 있다. 2027년 12개 거점이 권역의 유관기관과 협업한다.</p>
+        <p class="pt"><b>함의</b>성과는 졸업생과 비재학 청년의 센터 이용 비율, 거점 12개교의 의뢰 건수, 이용 청년의 취업 추적으로 잰다.</p></div>
+      <div class="col b"><div class="ch">기관을 합치지 않으면 창구만 늘어난다</div>
+        <p class="pt"><b>근거</b>영국은 고용센터와 진로서비스를 한 기관으로 합쳤고, 독일은 세 법률의 기관에 공동 운영의 법적 근거와 전산 체계를 주었다. 한국의 세 창구 사이에는 의뢰 규칙이 없다. 일선의 거버넌스 모형이 다르면 같은 청년에게 다른 서비스가 간다(Considine &amp; Lewis 2003). 대학에 다니지 않는 청년에게 대학 안의 창구는 또 하나의 문턱이다.</p>
+        <p class="pt"><b>사례</b>영국 진로상담사 500명 이동, 독일 368개 지역 협력체와 YouConnect. 유럽회계감사원은 조치별 참여자 기록이 없는 전달체계의 한계를 지적했다.</p>
+        <p class="pt"><b>함의</b>성과는 세 창구 사이의 의뢰 건수와 처리 기간, 이용 청년이 겹치는 정도, 한 청년의 기록이 몇 개 체계에 나뉘는지로 잰다.</p></div>
+    </div>
+    <div class="hyp"><div class="h">경쟁 가설: 2027년 대학 창구 확대와 청년 첫취업지원제도 신설은 무엇을 바꾸는가</div>
+      <p><b>H1 도달</b>대학 창구가 졸업생과 지역 청년에게 닿는다<span class="pred">맞다면 → 2027년 센터 이용자 가운데 졸업생과 비재학 청년의 비율이 늘고, 거점 12개교의 의뢰 실적이 공개된다.</span></p>
+      <p><b>H2 분절</b>창구가 늘고 청년은 흩어진다<span class="pred">맞다면 → 첫취업지원제도 참여자는 고용센터에, 대학 센터 이용자는 재학생에 머물고, 두 기록은 연결되지 않는다.</span></p>
+      <p><b>H3 대체</b>수당이 서비스 연계를 대신한다<span class="pred">맞다면 → 첫취업지원제도의 수당 수급률은 높으나 일경험·훈련 연계 비율은 낮다.</span></p></div>
+    <div class="close">세 가설은 2027년 센터 운영 지침의 의뢰 조항 유무, 청년 첫취업지원제도의 운영 기관과 첫해 실적, 2027년 청년정책 시행계획의 연계 과제로 가려볼 수 있다. 이 브리프는 첫취업지원제도의 창구 지정과 거점 12개교의 선정 결과를 계속 추적한다.</div>
+  </section>
+
+  <footer>
+    <b>발행·편집</b> 오지은 (연세대 공공문제연구소 전문연구원 · 행정학 박사) &nbsp;·&nbsp; 매주 월요일 오전 9시 &nbsp;·&nbsp; 아카이브 <a href="https://oje81.github.io/youth/">oje81.github.io/youth</a><br>
+    다음 호 예고 · 2026년 청년정책의 결산: 전담 조직, 기본계획, 청년 첫취업지원제도는 어떤 경로로 만들어졌는가, 정책 형성·변천의 렌즈로<br>
+    제보·기고, 그리고 브리프를 함께 받으실 분(성함·소속·이메일) 추천은 편집인에게 회신해 주세요. 수신을 원치 않으시면 알려주시면 바로 제외하겠습니다.<br>
+    이 브리프는 Claude(Anthropic)와 함께 만듭니다. 무엇을 실을지와 어떻게 읽을지는 편집인이 정합니다.
+  </footer>
+</div>
+</body>
+</html>
