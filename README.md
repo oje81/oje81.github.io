@@ -21,7 +21,7 @@ GitHub Pages 정적 사이트. 빌드 과정 없이 파일을 그대로 올리�
 ## 수정하는 법
 - 파일 교체: 해당 폴더에서 `Add file → Upload files` → 같은 이름 파일을 올리고 `Commit changes`
 - 한 줄 수정: 파일 열기 → 연필(Edit) 아이콘 → 수정 → `Commit changes`
-- 사진 교체: 같은 이름 `assets/portrait-2026.jpg`로 업로드 (세로형, 가로 560px 정도)
+- 사진 교체: 같은 이름 `assets/portrait-2026.jpg`로 업로드 (세로 3:4, 600×800px) 후, `index.html`의 `portrait-2026.jpg?v=날짜`에서 날짜를 바꿈 (안 바꾸면 방문자 브라우저에 옛 사진이 한동안 남을 수 있음)
 
 ## 새 호 추가
 1. `newsletter/issues/00N.html` 또는 `youth/issues/00N.html` 업로드
