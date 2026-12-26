@@ -84,7 +84,7 @@ footer.site{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:16px;f
 @media (max-width:520px){
   ol.tl li{grid-template-columns:44px minmax(0,1fr)}
   ol.tl .yr{grid-column:1/-1}
-  .issues a{grid-template-columns:52px minmax(0,1fr)}
+  .issues a{grid-template-columns:62px minmax(0,1fr)}
   .issues .dt{grid-column:2;grid-row:1}
   .issues .tt{grid-column:1/-1}
   .brief{padding:20px 18px}
@@ -127,12 +127,12 @@ ul.talks .v{display:block;font-size:.88rem;color:var(--ink2)}
 .brief.tight h3{font-size:1.3rem;margin:4px 0 2px}
 .brief.tight p{font-size:.92rem}
 .brief.tight .issues{margin-top:12px}
-.brief.tight .issues a{grid-template-columns:34px 94px minmax(0,1fr);padding:9px 4px;align-items:baseline}
+.brief.tight .issues a{grid-template-columns:62px 94px minmax(0,1fr);padding:9px 4px;align-items:baseline}
 .brief.tight .issues .tt{font-weight:600;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brief.tight .issues .tt span{display:none}
 .brief.tight .more{margin-top:12px;font-size:.9rem}
 @media (max-width:520px){
-  .brief.tight .issues a{grid-template-columns:34px minmax(0,1fr)}
+  .brief.tight .issues a{grid-template-columns:62px minmax(0,1fr)}
   .brief.tight .issues .dt{grid-column:2;grid-row:1;font-size:.75rem}
   .brief.tight .issues .tt{grid-column:1/-1;white-space:normal}
 }
