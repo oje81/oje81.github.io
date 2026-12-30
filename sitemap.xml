@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://oje81.github.io/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://oje81.github.io/newsletter/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://oje81.github.io/youth/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -57,7 +57,12 @@
   </url>
   <url>
     <loc>https://oje81.github.io/newsletter/issues/007.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oje81.github.io/newsletter/issues/008.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -107,12 +112,12 @@
   </url>
   <url>
     <loc>https://oje81.github.io/notes/posts/010.html</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-10-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oje81.github.io/notes/reading/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -206,6 +211,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://oje81.github.io/notes/reading/010-notes.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oje81.github.io/notes/reading/010.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://oje81.github.io/youth/issues/001.html</loc>
     <lastmod>2026-10-08</lastmod>
     <priority>0.6</priority>
@@ -268,6 +283,11 @@
   <url>
     <loc>https://oje81.github.io/youth/issues/014.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oje81.github.io/youth/issues/015.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

@@ -5,8 +5,29 @@
   <link>https://oje81.github.io/</link>
   <description>국제개발봉사 브리프, 글로벌 청년정책 브리프, 현장 노트, Reading</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 00:10:46 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 18:51:29 +0900</lastBuildDate>
   <atom:link href="https://oje81.github.io/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Reading 10 · 넓은 합의는 누구의 합의인가</title>
+    <link>https://oje81.github.io/notes/reading/010.html</link>
+    <guid isPermaLink="true">https://oje81.github.io/notes/reading/010.html</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <description>France Volontaires · Forum 「Volunteering for Sustainable Futures: Evidence and Pathways Beyond 2030」(2026)</description>
+  </item>
+  <item>
+    <title>국제개발봉사 브리프 No.8 · 수요는 누가 정하는가: 현지 주도 봉사의 조건</title>
+    <link>https://oje81.github.io/newsletter/issues/008.html</link>
+    <guid isPermaLink="true">https://oje81.github.io/newsletter/issues/008.html</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+    <description>현지 주도 · 수요 주도 · 수용기관 · 호주 봉사 프로그램 · 평화봉사단 우즈베키스탄</description>
+  </item>
+  <item>
+    <title>글로벌 청년정책 브리프 No.15 · 2026년 청년정책의 결산: 한 해의 변화는 전환인가, 층쌓기인가</title>
+    <link>https://oje81.github.io/youth/issues/015.html</link>
+    <guid isPermaLink="true">https://oje81.github.io/youth/issues/015.html</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+    <description>관계장관회의 4차 · 체감도평가 2027 · 미래대응기금 청년계정 6.4조 · 영국 밀번 보고서 · 정책 형성·변천</description>
+  </item>
   <item>
     <title>Reading 09 · 함께 평가했다는 것은 함께 정했다는 뜻인가</title>
     <link>https://oje81.github.io/notes/reading/009.html</link>
@@ -195,27 +216,6 @@
     <guid isPermaLink="true">https://oje81.github.io/notes/posts/009.html</guid>
     <pubDate>Fri, 02 Oct 2026 09:00:00 +0900</pubDate>
     <description>한국행정연구원 공공행정 ODA 델파이 조사 2차 응답</description>
-  </item>
-  <item>
-    <title>글로벌 청년정책 브리프 No.2 · 떠난 청년은 무엇을 가지고 돌아오는가</title>
-    <link>https://oje81.github.io/youth/issues/002.html</link>
-    <guid isPermaLink="true">https://oje81.github.io/youth/issues/002.html</guid>
-    <pubDate>Mon, 28 Sep 2026 09:00:00 +0900</pubDate>
-    <description>청년 국제 이동의 효과와 선택편향 · Erasmus 연구 · 워킹홀리데이 제도 변화</description>
-  </item>
-  <item>
-    <title>현장 노트 08 · 사업의 끝을 먼저 적는다는 것</title>
-    <link>https://oje81.github.io/notes/posts/008.html</link>
-    <guid isPermaLink="true">https://oje81.github.io/notes/posts/008.html</guid>
-    <pubDate>Thu, 24 Sep 2026 09:00:00 +0900</pubDate>
-    <description>키르기스스탄 프로젝트봉사단 이양계획서 초안</description>
-  </item>
-  <item>
-    <title>글로벌 청년정책 브리프 No.1 · 규범은 늘었는데, 무엇으로 성과를 셀 것인가</title>
-    <link>https://oje81.github.io/youth/issues/001.html</link>
-    <guid isPermaLink="true">https://oje81.github.io/youth/issues/001.html</guid>
-    <pubDate>Wed, 23 Sep 2026 09:00:00 +0900</pubDate>
-    <description>UN Youth2030 2단계 · 제2차 청년정책 기본계획 · ILO 청년고용 동향</description>
   </item>
 </channel>
 </rss>
